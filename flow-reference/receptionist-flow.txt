@@ -1,0 +1,257 @@
+SEHATCARE RECEPTIONIST APP
+COMPLETE SCREEN FLOW WITH SCREEN NAMES
+
+============================================================
+1. LOGIN AND DASHBOARD FLOW
+============================================================
+
+1. receptionist_001_login.png
+   Screen Name: Receptionist Login
+   Flow:
+   Login
+   -> Enter email/mobile number and password
+   -> Successful login
+   -> Receptionist Dashboard
+
+2. receptionist_002_dashboard.png
+   Screen Name: Receptionist Dashboard
+   Main Actions:
+   -> Search Patient
+   -> Register Walk-in Patient
+   -> Book Appointment
+   -> View Live Queue
+   -> Collect Payment
+   -> Open Patient Communications
+   -> Open Receptionist Profile
+
+
+============================================================
+2. EXISTING PATIENT FLOW
+============================================================
+
+Receptionist Dashboard
+-> Patient Search
+-> Select Existing Patient
+-> Appointment Detail or Book Appointment
+-> Patient Check-in
+-> Live Queue
+-> Billing Collection
+-> Payment Success / Receipt
+
+3. receptionist_003_patient_search.png
+   Screen Name: Patient Search
+   Purpose:
+   Search an existing patient using name, mobile number, or UHID.
+   Actions:
+   -> Select patient
+   -> Open patient appointment/check-in
+   -> Register as walk-in when patient is not found
+
+4. receptionist_010_book_appointment.png
+   Screen Name: Book Appointment
+   Flow:
+   -> Select patient
+   -> Select doctor
+   -> Select date and time slot
+   -> Select consultation type
+   -> Confirm booking
+   -> Appointment Detail
+
+5. receptionist_011_appointment_detail.png
+   Screen Name: Receptionist Appointment Detail
+   Purpose:
+   View appointment, doctor, patient, slot, visit type, and status details.
+   Actions:
+   -> Check in patient
+   -> Reschedule appointment
+   -> Cancel appointment
+   -> View billing status
+
+6. receptionist_005_patient_checkin.png
+   Screen Name: Patient Check-in
+   Flow:
+   -> Verify patient and appointment details
+   -> Confirm reason for visit
+   -> Check in patient
+   -> Add patient to Live Queue
+
+7. receptionist_006_live_queue.png
+   Screen Name: Live Queue
+   Actions:
+   -> View waiting patients
+   -> View token and waiting time
+   -> Call next patient
+   -> Mark patient in consultation
+   -> Mark consultation completed
+
+8. receptionist_007_billing_collection.png
+   Screen Name: Billing Collection
+   Flow:
+   -> Review consultation, test, and medicine charges
+   -> Apply approved discount
+   -> Select payment mode
+   -> Collect payment
+   -> Payment Success / Receipt
+
+9. receptionist_013_payment_success_receipt.png
+   Screen Name: Payment Success / Receipt
+   Actions:
+   -> View invoice and payment details
+   -> Print receipt
+   -> Download receipt
+   -> Share receipt with patient
+   -> Return to Dashboard
+
+
+============================================================
+3. NEW WALK-IN PATIENT FLOW
+============================================================
+
+Receptionist Dashboard
+-> Walk-in Registration
+-> Walk-in Token / Registration Success
+-> Patient Check-in
+-> Live Queue
+-> Consultation
+-> Billing Collection
+-> Payment Success / Receipt
+
+10. receptionist_004_walkin_registration.png
+    Screen Name: Walk-in Registration
+    Flow:
+    -> Enter patient name
+    -> Enter mobile number
+    -> Enter date of birth
+    -> Select gender
+    -> Enter optional email and address
+    -> Register patient
+    -> Walk-in Token / Registration Success
+
+11. receptionist_012_walkin_token_success.png
+    Screen Name: Walk-in Token / Registration Success
+    Purpose:
+    Confirm successful walk-in registration and appointment/token creation.
+    Actions:
+    -> View registered patient and appointment information
+    -> Continue to Patient Check-in
+    -> Open Live Queue
+    -> Return to Dashboard
+
+12. receptionist_005_patient_checkin.png
+    Screen Name: Patient Check-in
+    Flow:
+    -> Confirm walk-in details
+    -> Check in patient
+    -> Add patient to queue
+
+13. receptionist_006_live_queue.png
+    Screen Name: Live Queue
+    Flow:
+    -> Patient waits with generated token
+    -> Receptionist calls or assigns next patient
+    -> Doctor starts consultation
+
+
+============================================================
+4. PATIENT COMMUNICATION FLOW
+============================================================
+
+Receptionist Dashboard
+-> Patient Communications
+-> Select message/category
+-> Send or review communication
+
+14. receptionist_008_patient_communications.png
+    Screen Name: Patient Communications
+    Categories:
+    -> All
+    -> Appointment Confirmations
+    -> Reminders
+    -> Promotions
+    Uses:
+    -> Send appointment confirmation
+    -> Send appointment reminder
+    -> Send reschedule/cancellation update
+    -> Send payment receipt or report notification
+
+
+============================================================
+5. RECEPTIONIST PROFILE FLOW
+============================================================
+
+Receptionist Dashboard
+-> Receptionist Profile
+
+15. receptionist_009_profile.png
+    Screen Name: Receptionist Profile
+    Information:
+    -> Name and profile photo
+    -> Employee ID
+    -> Email and mobile number
+    -> Department and joining date
+    Actions:
+    -> Edit profile
+    -> Change password
+    -> Logout
+
+
+============================================================
+6. COMPLETE END-TO-END RECEPTIONIST FLOW
+============================================================
+
+Receptionist Login
+-> Receptionist Dashboard
+
+Receptionist Dashboard
+├─ Existing Patient
+│  -> Patient Search
+│  -> Book Appointment / Appointment Detail
+│  -> Patient Check-in
+│  -> Live Queue
+│  -> Billing Collection
+│  -> Payment Success / Receipt
+│
+├─ New Walk-in Patient
+│  -> Walk-in Registration
+│  -> Walk-in Token / Registration Success
+│  -> Patient Check-in
+│  -> Live Queue
+│  -> Billing Collection
+│  -> Payment Success / Receipt
+│
+├─ Appointment Operations
+│  -> Book Appointment
+│  -> Appointment Detail
+│  -> Check-in / Reschedule / Cancel
+│
+├─ Queue Operations
+│  -> Live Queue
+│  -> Call Next Patient
+│  -> Update Consultation Status
+│
+├─ Patient Communications
+│  -> Confirmation / Reminder / Update
+│
+└─ Receptionist Profile
+   -> Edit Profile / Change Password / Logout
+
+
+============================================================
+7. SCREEN FILE LIST
+============================================================
+
+1. receptionist_001_login.png
+2. receptionist_002_dashboard.png
+3. receptionist_003_patient_search.png
+4. receptionist_004_walkin_registration.png
+5. receptionist_005_patient_checkin.png
+6. receptionist_006_live_queue.png
+7. receptionist_007_billing_collection.png
+8. receptionist_008_patient_communications.png
+9. receptionist_009_profile.png
+10. receptionist_010_book_appointment.png
+11. receptionist_011_appointment_detail.png
+12. receptionist_012_walkin_token_success.png
+13. receptionist_013_payment_success_receipt.png
+
+Total Receptionist Screen Images: 13

@@ -1,0 +1,4333 @@
+{
+  "screens": [
+    {
+      "role": "admin",
+      "id": "admin_001_login",
+      "title": "Clinic Admin Login",
+      "kind": "login",
+      "subtitle": "Sign in to manage your clinic or hospital.",
+      "fields": [
+        {
+          "label": "Email or mobile",
+          "placeholder": "Enter email or mobile",
+          "keyboard": "default"
+        },
+        {
+          "label": "Password",
+          "placeholder": "Enter password",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Login",
+        "route": "/admin/admin_004_two_factor_verification",
+        "icon": "log-in-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Forgot Password?",
+        "route": "/admin/admin_002_forgot_password",
+        "icon": "help-circle-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "admin",
+      "id": "admin_002_forgot_password",
+      "title": "Forgot Password",
+      "kind": "form",
+      "subtitle": "Receive a secure reset link or OTP.",
+      "fields": [
+        {
+          "label": "Registered email or mobile",
+          "placeholder": "Enter registered email or mobile",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Send Reset Link",
+        "route": "/admin/admin_003_reset_password",
+        "icon": "mail-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Back to Login",
+        "route": "/admin/admin_001_login",
+        "icon": "arrow-back-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_003_reset_password",
+      "title": "Reset Password",
+      "kind": "form",
+      "subtitle": "Create a strong new password for your account.",
+      "fields": [
+        {
+          "label": "New password",
+          "placeholder": "Enter new password",
+          "keyboard": "default"
+        },
+        {
+          "label": "Confirm password",
+          "placeholder": "Enter confirm password",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Update Password",
+        "route": "/admin/admin_001_login",
+        "icon": "lock-closed-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_004_two_factor_verification",
+      "title": "Two-Factor Verification",
+      "kind": "otp",
+      "subtitle": "Enter the verification code sent to your registered contact.",
+      "primary": {
+        "label": "Verify & Continue",
+        "route": "/admin/admin_005_dashboard",
+        "icon": "shield-checkmark-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Resend Code",
+        "route": "/admin/admin_004_two_factor_verification",
+        "icon": "refresh-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "admin",
+      "id": "admin_005_dashboard",
+      "title": "Provider Admin Dashboard",
+      "kind": "dashboard",
+      "subtitle": "Monitor appointments, revenue and clinic operations.",
+      "stats": [
+        [
+          "Appointments",
+          "42"
+        ],
+        [
+          "Live Queue",
+          "12"
+        ],
+        [
+          "New Patients",
+          "18"
+        ],
+        [
+          "Revenue",
+          "₹1.48L"
+        ]
+      ],
+      "actions": [
+        {
+          "label": "Appointments",
+          "route": "/admin/admin_007_appointment_management",
+          "icon": "calendar-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Live Queue",
+          "route": "/admin/admin_008_live_reception_queue",
+          "icon": "people-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Patients",
+          "route": "/admin/admin_009_patient_management",
+          "icon": "person-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Doctors",
+          "route": "/admin/admin_013_doctor_management",
+          "icon": "medkit-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Staff",
+          "route": "/admin/admin_016_staff_management",
+          "icon": "people-circle-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Billing",
+          "route": "/admin/admin_033_billing_invoice_list",
+          "icon": "receipt-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Branches",
+          "route": "/admin/admin_019_branch_management",
+          "icon": "business-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Reports",
+          "route": "/admin/admin_024_reports_analytics",
+          "icon": "bar-chart-outline",
+          "tone": "primary"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Today’s overview",
+          "rows": [
+            [
+              "10:30 AM",
+              "Rahul Sharma · Dr. Patel"
+            ],
+            [
+              "11:00 AM",
+              "Priya Sharma · Dr. Mehra"
+            ],
+            [
+              "Pending follow-ups",
+              "5 patients require action"
+            ]
+          ]
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_006_appointment_calendar",
+      "title": "Appointment Calendar",
+      "kind": "calendar",
+      "subtitle": "View doctor schedules and appointments by date.",
+      "primary": {
+        "label": "Create Appointment",
+        "route": "/admin/admin_030_create_edit_appointment",
+        "icon": "add-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Appointment List",
+        "route": "/admin/admin_007_appointment_management",
+        "icon": "list-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_007_appointment_management",
+      "title": "Appointment Management",
+      "kind": "list",
+      "subtitle": "Search, filter and update all appointments.",
+      "chips": [
+        "All",
+        "Upcoming",
+        "Completed",
+        "Cancelled"
+      ],
+      "items": [
+        [
+          "Rahul Sharma",
+          "10:30 AM · Dr. Patel",
+          "Upcoming"
+        ],
+        [
+          "Priya Sharma",
+          "11:00 AM · Dr. Mehra",
+          "Checked-in"
+        ],
+        [
+          "Sumit Mishra",
+          "12:15 PM · Dr. Gupta",
+          "Completed"
+        ]
+      ],
+      "primary": {
+        "label": "Create Appointment",
+        "route": "/admin/admin_030_create_edit_appointment",
+        "icon": "add-outline",
+        "tone": "primary"
+      },
+      "itemRoute": "/admin/admin_031_appointment_detail",
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_008_live_reception_queue",
+      "title": "Live Reception Queue",
+      "kind": "queue",
+      "subtitle": "Track waiting, in-consultation and completed patients.",
+      "stats": [
+        [
+          "Waiting",
+          "12"
+        ],
+        [
+          "In Consult",
+          "4"
+        ],
+        [
+          "Completed",
+          "26"
+        ]
+      ],
+      "items": [
+        [
+          "Aarav Sharma",
+          "Token 14 · 5 min",
+          "In Consultation"
+        ],
+        [
+          "Neha Kapoor",
+          "Token 15 · 8 min",
+          "Waiting"
+        ],
+        [
+          "Priya Singh",
+          "Token 16 · Billing",
+          "Completed"
+        ]
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_009_patient_management",
+      "title": "Patient Management",
+      "kind": "list",
+      "subtitle": "Manage patient records, appointments and reports.",
+      "chips": [
+        "All Patients",
+        "Recent",
+        "Follow-up Due"
+      ],
+      "items": [
+        [
+          "Rahul Sharma",
+          "UHID UH10001 · 35 yrs",
+          "Active"
+        ],
+        [
+          "Aisha Sharma",
+          "UHID UH10002 · 28 yrs",
+          "Active"
+        ],
+        [
+          "Anil Kapoor",
+          "UHID UH10003 · 45 yrs",
+          "Follow-up"
+        ]
+      ],
+      "primary": {
+        "label": "Add Patient",
+        "route": "/admin/admin_010_patient_profile_detail",
+        "icon": "person-add-outline",
+        "tone": "primary"
+      },
+      "itemRoute": "/admin/admin_010_patient_profile_detail",
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_010_patient_profile_detail",
+      "title": "Patient Profile Detail",
+      "kind": "detail",
+      "subtitle": "Complete clinical and appointment overview.",
+      "sections": [
+        {
+          "title": "Patient information",
+          "rows": [
+            [
+              "UHID",
+              "UH10001"
+            ],
+            [
+              "Mobile",
+              "+91 98765 43210"
+            ],
+            [
+              "Blood group",
+              "B+"
+            ]
+          ]
+        },
+        {
+          "title": "Medical history",
+          "rows": [
+            [
+              "Allergies",
+              "Penicillin"
+            ],
+            [
+              "Chronic condition",
+              "Hypertension"
+            ],
+            [
+              "Last visit",
+              "20 May 2026"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Uploaded Reports",
+          "route": "/admin/admin_011_uploaded_reports_viewer",
+          "icon": "document-text-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Follow-ups",
+          "route": "/admin/admin_012_followup_management",
+          "icon": "notifications-outline",
+          "tone": "primary"
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_011_uploaded_reports_viewer",
+      "title": "Uploaded Reports Viewer",
+      "kind": "detail",
+      "subtitle": "Preview, download or share patient reports.",
+      "sections": [
+        {
+          "title": "Report details",
+          "rows": [
+            [
+              "Type",
+              "Blood Test Report"
+            ],
+            [
+              "Uploaded",
+              "18 May 2026"
+            ],
+            [
+              "Doctor",
+              "Dr. Anjali Sharma"
+            ]
+          ]
+        }
+      ],
+      "primary": {
+        "label": "Share Report",
+        "route": "/admin/admin_010_patient_profile_detail",
+        "icon": "share-social-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_012_followup_management",
+      "title": "Follow-up Management",
+      "kind": "list",
+      "subtitle": "Assign, remind and close patient follow-ups.",
+      "chips": [
+        "Pending",
+        "Due Today",
+        "Completed"
+      ],
+      "items": [
+        [
+          "Rahul Sharma",
+          "Hypertension review · Today",
+          "Pending"
+        ],
+        [
+          "Aisha Sharma",
+          "Post-consult call · Tomorrow",
+          "Assigned"
+        ],
+        [
+          "Anil Kapoor",
+          "Lab report review",
+          "Completed"
+        ]
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_013_doctor_management",
+      "title": "Doctor Management",
+      "kind": "list",
+      "subtitle": "Manage doctor profiles, assignments and status.",
+      "chips": [
+        "All",
+        "Available",
+        "On Leave"
+      ],
+      "items": [
+        [
+          "Dr. Anjali Sharma",
+          "Cardiologist · 12 yrs",
+          "Available"
+        ],
+        [
+          "Dr. Rajesh Patel",
+          "General Physician · 8 yrs",
+          "Busy"
+        ],
+        [
+          "Dr. Meera Gupta",
+          "Dermatologist · 10 yrs",
+          "On Leave"
+        ]
+      ],
+      "primary": {
+        "label": "Add Doctor",
+        "route": "/admin/admin_014_add_edit_doctor",
+        "icon": "person-add-outline",
+        "tone": "primary"
+      },
+      "itemRoute": "/admin/admin_014_add_edit_doctor",
+      "secondary": {
+        "label": "Doctor Reports",
+        "route": "/admin/admin_015_doctor_reports",
+        "icon": "bar-chart-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_014_add_edit_doctor",
+      "title": "Add / Edit Doctor",
+      "kind": "form",
+      "subtitle": "Configure professional details, fees and branch assignment.",
+      "fields": [
+        {
+          "label": "Full name",
+          "placeholder": "Enter full name",
+          "keyboard": "default"
+        },
+        {
+          "label": "Specialization",
+          "placeholder": "Enter specialization",
+          "keyboard": "default"
+        },
+        {
+          "label": "Qualification",
+          "placeholder": "Enter qualification",
+          "keyboard": "default"
+        },
+        {
+          "label": "Mobile",
+          "placeholder": "Enter mobile",
+          "keyboard": "default"
+        },
+        {
+          "label": "Email",
+          "placeholder": "Enter email",
+          "keyboard": "default"
+        },
+        {
+          "label": "Department",
+          "placeholder": "Enter department",
+          "keyboard": "default"
+        },
+        {
+          "label": "Consultation fee",
+          "placeholder": "₹ 0",
+          "keyboard": "numeric"
+        }
+      ],
+      "primary": {
+        "label": "Save Doctor",
+        "route": "/admin/admin_013_doctor_management",
+        "icon": "save-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_015_doctor_reports",
+      "title": "Doctor Reports",
+      "kind": "reports",
+      "subtitle": "Review doctor performance and patient metrics.",
+      "stats": [
+        [
+          "Appointments",
+          "128"
+        ],
+        [
+          "Completed",
+          "112"
+        ],
+        [
+          "No-shows",
+          "8"
+        ],
+        [
+          "Avg. Rating",
+          "4.8"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Top doctors",
+          "rows": [
+            [
+              "Dr. Anjali Sharma",
+              "42 consultations"
+            ],
+            [
+              "Dr. Rajesh Patel",
+              "36 consultations"
+            ],
+            [
+              "Dr. Meera Gupta",
+              "31 consultations"
+            ]
+          ]
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_016_staff_management",
+      "title": "Staff Management",
+      "kind": "list",
+      "subtitle": "Manage receptionist and operational staff accounts.",
+      "chips": [
+        "All Staff",
+        "Active",
+        "Inactive"
+      ],
+      "items": [
+        [
+          "Sarah Jenkins",
+          "Receptionist · Main Branch",
+          "Active"
+        ],
+        [
+          "Vikram Kumar",
+          "Billing Executive · City Branch",
+          "Active"
+        ],
+        [
+          "Neha Singh",
+          "Nurse · Main Branch",
+          "Inactive"
+        ]
+      ],
+      "primary": {
+        "label": "Add Staff",
+        "route": "/admin/admin_017_add_edit_staff",
+        "icon": "person-add-outline",
+        "tone": "primary"
+      },
+      "itemRoute": "/admin/admin_017_add_edit_staff",
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_017_add_edit_staff",
+      "title": "Add / Edit Staff",
+      "kind": "form",
+      "subtitle": "Assign staff role, branch and access status.",
+      "fields": [
+        {
+          "label": "Full name",
+          "placeholder": "Enter full name",
+          "keyboard": "default"
+        },
+        {
+          "label": "Mobile",
+          "placeholder": "Enter mobile",
+          "keyboard": "default"
+        },
+        {
+          "label": "Email",
+          "placeholder": "Enter email",
+          "keyboard": "default"
+        },
+        {
+          "label": "Role",
+          "placeholder": "Enter role",
+          "keyboard": "default"
+        },
+        {
+          "label": "Department",
+          "placeholder": "Enter department",
+          "keyboard": "default"
+        },
+        {
+          "label": "Branch",
+          "placeholder": "Enter branch",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Save Staff",
+        "route": "/admin/admin_016_staff_management",
+        "icon": "save-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_018_clinic_profile",
+      "title": "Clinic Profile Management",
+      "kind": "profile",
+      "subtitle": "Maintain clinic identity, address and legal information.",
+      "sections": [
+        {
+          "title": "Clinic details",
+          "rows": [
+            [
+              "Clinic name",
+              "SehatCare Multispeciality Clinic"
+            ],
+            [
+              "Registration",
+              "SC-2026-001"
+            ],
+            [
+              "GSTIN",
+              "09ABCDE1234F1Z5"
+            ]
+          ]
+        },
+        {
+          "title": "Contact",
+          "rows": [
+            [
+              "Mobile",
+              "+91 98765 43210"
+            ],
+            [
+              "Email",
+              "admin@sehatcare.in"
+            ],
+            [
+              "Address",
+              "Sector 18, Noida"
+            ]
+          ]
+        }
+      ],
+      "primary": {
+        "label": "Edit Clinic Profile",
+        "route": "/admin/admin_018_clinic_profile",
+        "icon": "create-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_019_branch_management",
+      "title": "Branch Management",
+      "kind": "list",
+      "subtitle": "Add, edit and activate clinic branches.",
+      "chips": [
+        "All",
+        "Active",
+        "Inactive"
+      ],
+      "items": [
+        [
+          "Main Branch",
+          "Noida · BR001",
+          "Active"
+        ],
+        [
+          "City Centre",
+          "Delhi · BR002",
+          "Active"
+        ],
+        [
+          "West Branch",
+          "Gurugram · BR003",
+          "Inactive"
+        ]
+      ],
+      "primary": {
+        "label": "Add Branch",
+        "route": "/admin/admin_032_add_edit_branch",
+        "icon": "add-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Switch Branch",
+        "route": "/admin/admin_020_branch_switcher",
+        "icon": "swap-horizontal-outline",
+        "tone": "ghost"
+      },
+      "itemRoute": "/admin/admin_032_add_edit_branch",
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_020_branch_switcher",
+      "title": "Branch Switcher",
+      "kind": "list",
+      "subtitle": "Select the operational branch context.",
+      "items": [
+        [
+          "Main Branch",
+          "Noida · Current branch",
+          "Selected"
+        ],
+        [
+          "City Centre",
+          "Delhi",
+          "Available"
+        ],
+        [
+          "West Branch",
+          "Gurugram",
+          "Inactive"
+        ]
+      ],
+      "primary": {
+        "label": "Confirm Branch",
+        "route": "/admin/admin_005_dashboard",
+        "icon": "checkmark-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_021_invoice_detail",
+      "title": "Invoice Detail",
+      "kind": "billing",
+      "subtitle": "Review invoice items, payments and balance.",
+      "stats": [
+        [
+          "Invoice Total",
+          "₹4,250"
+        ],
+        [
+          "Paid",
+          "₹4,250"
+        ],
+        [
+          "Balance",
+          "₹0"
+        ],
+        [
+          "Status",
+          "Paid"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Line items",
+          "rows": [
+            [
+              "Consultation",
+              "₹1,500"
+            ],
+            [
+              "Lab Test",
+              "₹950"
+            ],
+            [
+              "Medicines",
+              "₹1,800"
+            ]
+          ]
+        }
+      ],
+      "primary": {
+        "label": "Share Invoice",
+        "route": "/admin/admin_033_billing_invoice_list",
+        "icon": "share-social-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_022_notification_center",
+      "title": "Notification Center",
+      "kind": "notifications",
+      "subtitle": "System, appointment and billing alerts.",
+      "chips": [
+        "All",
+        "Appointments",
+        "Billing",
+        "System"
+      ],
+      "items": [
+        [
+          "New appointment",
+          "Rahul Sharma booked 10:30 AM",
+          "10:05 AM"
+        ],
+        [
+          "Payment received",
+          "Invoice INV-2048 paid",
+          "9:45 AM"
+        ],
+        [
+          "Doctor on leave",
+          "Dr. Meera blocked tomorrow",
+          "Yesterday"
+        ]
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_023_notification_management",
+      "title": "Notification Management",
+      "kind": "list",
+      "subtitle": "Control patient reminders and operational alerts.",
+      "items": [
+        [
+          "Appointment reminders",
+          "SMS and push notification",
+          "Enabled"
+        ],
+        [
+          "Payment alerts",
+          "Notify on successful payments",
+          "Enabled"
+        ],
+        [
+          "Promotional messages",
+          "Patient offers and campaigns",
+          "Disabled"
+        ]
+      ],
+      "primary": {
+        "label": "Create Rule",
+        "route": "/admin/admin_036_notification_rule_editor",
+        "icon": "add-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_024_reports_analytics",
+      "title": "Reports & Analytics",
+      "kind": "reports",
+      "subtitle": "Track revenue, appointments and patient growth.",
+      "stats": [
+        [
+          "Revenue",
+          "₹8.42L"
+        ],
+        [
+          "Appointments",
+          "1,248"
+        ],
+        [
+          "New Patients",
+          "286"
+        ],
+        [
+          "Avg. Rating",
+          "4.7"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Top services",
+          "rows": [
+            [
+              "General Consultation",
+              "₹2.8L"
+            ],
+            [
+              "Cardiology",
+              "₹1.9L"
+            ],
+            [
+              "Diagnostics",
+              "₹1.4L"
+            ]
+          ]
+        }
+      ],
+      "primary": {
+        "label": "Export Report",
+        "route": "/admin/admin_024_reports_analytics",
+        "icon": "download-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_025_roles_permissions",
+      "title": "Roles & Permissions",
+      "kind": "list",
+      "subtitle": "Define access levels for clinic users.",
+      "items": [
+        [
+          "Clinic Administrator",
+          "Full operational access",
+          "12 users"
+        ],
+        [
+          "Receptionist",
+          "Appointments, queue and billing",
+          "8 users"
+        ],
+        [
+          "Doctor",
+          "Consultation and patient records",
+          "24 users"
+        ]
+      ],
+      "primary": {
+        "label": "Create Role",
+        "route": "/admin/admin_035_create_edit_role",
+        "icon": "add-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Audit Logs",
+        "route": "/admin/admin_026_audit_logs",
+        "icon": "reader-outline",
+        "tone": "ghost"
+      },
+      "itemRoute": "/admin/admin_035_create_edit_role",
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_026_audit_logs",
+      "title": "Audit Logs",
+      "kind": "list",
+      "subtitle": "Review security, data and billing activity.",
+      "chips": [
+        "All",
+        "Security",
+        "Records",
+        "Billing"
+      ],
+      "items": [
+        [
+          "Admin login",
+          "admin@sehatcare.in · Successful",
+          "10:04 AM"
+        ],
+        [
+          "Role updated",
+          "Receptionist permissions changed",
+          "9:42 AM"
+        ],
+        [
+          "Refund initiated",
+          "Invoice INV-2048 · ₹500",
+          "Yesterday"
+        ]
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_027_change_password",
+      "title": "Change Password",
+      "kind": "form",
+      "subtitle": "Update your administrator account password.",
+      "fields": [
+        {
+          "label": "Current password",
+          "placeholder": "Enter current password",
+          "keyboard": "default"
+        },
+        {
+          "label": "New password",
+          "placeholder": "Enter new password",
+          "keyboard": "default"
+        },
+        {
+          "label": "Confirm password",
+          "placeholder": "Enter confirm password",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Change Password",
+        "route": "/admin/admin_037_admin_profile",
+        "icon": "lock-closed-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_028_global_search",
+      "title": "Global Search",
+      "kind": "search",
+      "subtitle": "Search patients, doctors, appointments and invoices.",
+      "chips": [
+        "Patients",
+        "Doctors",
+        "Appointments",
+        "Invoices"
+      ],
+      "items": [
+        [
+          "Rahul Sharma",
+          "Patient · UH10001",
+          "Patient"
+        ],
+        [
+          "Dr. Rajesh Patel",
+          "Doctor · General Physician",
+          "Doctor"
+        ],
+        [
+          "INV-2048",
+          "Invoice · ₹4,250",
+          "Invoice"
+        ]
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_029_settings_configuration",
+      "title": "Settings & Configuration",
+      "kind": "list",
+      "subtitle": "Manage general, billing, notification and integration settings.",
+      "items": [
+        [
+          "General Settings",
+          "Clinic information and preferences",
+          "Open"
+        ],
+        [
+          "Appointment Settings",
+          "Slots, duration and cancellation rules",
+          "Open"
+        ],
+        [
+          "Billing Settings",
+          "Taxes, invoices and payment methods",
+          "Open"
+        ],
+        [
+          "Notification Settings",
+          "Templates and delivery channels",
+          "Open"
+        ],
+        [
+          "Integrations",
+          "API and third-party connections",
+          "Open"
+        ],
+        [
+          "Backup & Restore",
+          "Export or restore configuration",
+          "Open"
+        ]
+      ],
+      "actions": [
+        {
+          "label": "Roles & Permissions",
+          "route": "/admin/admin_025_roles_permissions",
+          "icon": "key-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Admin Profile",
+          "route": "/admin/admin_037_admin_profile",
+          "icon": "person-outline",
+          "tone": "primary"
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_030_create_edit_appointment",
+      "title": "Create / Edit Appointment",
+      "kind": "form",
+      "subtitle": "Select patient, doctor, branch and consultation slot.",
+      "fields": [
+        {
+          "label": "Patient",
+          "placeholder": "Enter patient",
+          "keyboard": "default"
+        },
+        {
+          "label": "Doctor",
+          "placeholder": "Enter doctor",
+          "keyboard": "default"
+        },
+        {
+          "label": "Branch",
+          "placeholder": "Enter branch",
+          "keyboard": "default"
+        },
+        {
+          "label": "Appointment date",
+          "placeholder": "Enter appointment date",
+          "keyboard": "default"
+        },
+        {
+          "label": "Time slot",
+          "placeholder": "Enter time slot",
+          "keyboard": "default"
+        },
+        {
+          "label": "Consultation type",
+          "placeholder": "Enter consultation type",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Save Appointment",
+        "route": "/admin/admin_031_appointment_detail",
+        "icon": "save-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_031_appointment_detail",
+      "title": "Admin Appointment Detail",
+      "kind": "detail",
+      "subtitle": "Review appointment, patient, payment and visit information.",
+      "sections": [
+        {
+          "title": "Patient",
+          "rows": [
+            [
+              "Name",
+              "Rahul Sharma"
+            ],
+            [
+              "UHID",
+              "UH10001"
+            ],
+            [
+              "Mobile",
+              "+91 98765 43210"
+            ]
+          ]
+        },
+        {
+          "title": "Appointment",
+          "rows": [
+            [
+              "Doctor",
+              "Dr. Rajesh Patel"
+            ],
+            [
+              "Date & time",
+              "22 May 2026 · 10:30 AM"
+            ],
+            [
+              "Type",
+              "Clinic Visit"
+            ],
+            [
+              "Payment",
+              "₹500 · Paid"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Edit",
+          "route": "/admin/admin_030_create_edit_appointment",
+          "icon": "create-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Open Queue",
+          "route": "/admin/admin_008_live_reception_queue",
+          "icon": "people-outline",
+          "tone": "primary"
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_032_add_edit_branch",
+      "title": "Add / Edit Branch",
+      "kind": "form",
+      "subtitle": "Configure branch identity, address and status.",
+      "fields": [
+        {
+          "label": "Branch name",
+          "placeholder": "Enter branch name",
+          "keyboard": "default"
+        },
+        {
+          "label": "Branch code",
+          "placeholder": "Enter branch code",
+          "keyboard": "default"
+        },
+        {
+          "label": "Address",
+          "placeholder": "Enter address",
+          "keyboard": "default"
+        },
+        {
+          "label": "State",
+          "placeholder": "Enter state",
+          "keyboard": "default"
+        },
+        {
+          "label": "City",
+          "placeholder": "Enter city",
+          "keyboard": "default"
+        },
+        {
+          "label": "Operating status",
+          "placeholder": "Enter operating status",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Save Branch",
+        "route": "/admin/admin_019_branch_management",
+        "icon": "save-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_033_billing_invoice_list",
+      "title": "Billing & Invoice List",
+      "kind": "list",
+      "subtitle": "Search invoices and monitor payment status.",
+      "chips": [
+        "All Invoices",
+        "Paid",
+        "Unpaid"
+      ],
+      "items": [
+        [
+          "INV-2048",
+          "Rahul Sharma · ₹4,250",
+          "Paid"
+        ],
+        [
+          "INV-2047",
+          "Aisha Sharma · ₹1,500",
+          "Unpaid"
+        ],
+        [
+          "INV-2046",
+          "Anil Kapoor · ₹2,800",
+          "Paid"
+        ]
+      ],
+      "primary": {
+        "label": "Create Invoice",
+        "route": "/admin/admin_021_invoice_detail",
+        "icon": "add-outline",
+        "tone": "primary"
+      },
+      "itemRoute": "/admin/admin_021_invoice_detail",
+      "secondary": {
+        "label": "Payment / Refund",
+        "route": "/admin/admin_034_payment_refund_detail",
+        "icon": "cash-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_034_payment_refund_detail",
+      "title": "Payment / Refund Detail",
+      "kind": "billing",
+      "subtitle": "Verify transaction information and initiate refund.",
+      "stats": [
+        [
+          "Payment ID",
+          "PAY-9051"
+        ],
+        [
+          "Amount",
+          "₹4,250"
+        ],
+        [
+          "Method",
+          "UPI"
+        ],
+        [
+          "Status",
+          "Successful"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Transaction",
+          "rows": [
+            [
+              "Patient",
+              "Rahul Sharma"
+            ],
+            [
+              "Invoice",
+              "INV-2048"
+            ],
+            [
+              "Paid on",
+              "20 May 2026"
+            ]
+          ]
+        }
+      ],
+      "primary": {
+        "label": "Initiate Refund",
+        "route": "/admin/admin_033_billing_invoice_list",
+        "icon": "return-down-back-outline",
+        "tone": "danger"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_035_create_edit_role",
+      "title": "Create / Edit Role",
+      "kind": "form",
+      "subtitle": "Configure role name and module permissions.",
+      "fields": [
+        {
+          "label": "Role name",
+          "placeholder": "Enter role name",
+          "keyboard": "default"
+        },
+        {
+          "label": "Description",
+          "placeholder": "Enter description",
+          "keyboard": "default"
+        },
+        {
+          "label": "Dashboard access",
+          "placeholder": "Enter dashboard access",
+          "keyboard": "default"
+        },
+        {
+          "label": "Patient management access",
+          "placeholder": "Enter patient management access",
+          "keyboard": "default"
+        },
+        {
+          "label": "Appointment access",
+          "placeholder": "Enter appointment access",
+          "keyboard": "default"
+        },
+        {
+          "label": "Billing access",
+          "placeholder": "Enter billing access",
+          "keyboard": "default"
+        },
+        {
+          "label": "Reports access",
+          "placeholder": "Enter reports access",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Save Role",
+        "route": "/admin/admin_025_roles_permissions",
+        "icon": "save-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_036_notification_rule_editor",
+      "title": "Create / Edit Notification Rule",
+      "kind": "form",
+      "subtitle": "Configure trigger, recipients and notification type.",
+      "fields": [
+        {
+          "label": "Rule name",
+          "placeholder": "Enter rule name",
+          "keyboard": "default"
+        },
+        {
+          "label": "Notification type",
+          "placeholder": "Enter notification type",
+          "keyboard": "default"
+        },
+        {
+          "label": "Trigger event",
+          "placeholder": "Enter trigger event",
+          "keyboard": "default"
+        },
+        {
+          "label": "Recipient",
+          "placeholder": "Enter recipient",
+          "keyboard": "default"
+        },
+        {
+          "label": "Active status",
+          "placeholder": "Enter active status",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Save Rule",
+        "route": "/admin/admin_023_notification_management",
+        "icon": "save-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "admin",
+      "id": "admin_037_admin_profile",
+      "title": "Clinic Admin Profile",
+      "kind": "profile",
+      "subtitle": "View and maintain administrator account information.",
+      "sections": [
+        {
+          "title": "Account",
+          "rows": [
+            [
+              "Name",
+              "Admin User"
+            ],
+            [
+              "Role",
+              "Clinic Administrator"
+            ],
+            [
+              "Email",
+              "admin@sehatcare.in"
+            ],
+            [
+              "Mobile",
+              "+91 98765 43210"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Edit Profile",
+          "route": "/admin/admin_037_admin_profile",
+          "icon": "create-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Change Password",
+          "route": "/admin/admin_027_change_password",
+          "icon": "lock-closed-outline",
+          "tone": "primary"
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_001_login",
+      "title": "Doctor Login",
+      "kind": "login",
+      "subtitle": "Sign in to access your provider dashboard.",
+      "fields": [
+        {
+          "label": "Mobile number",
+          "placeholder": "Enter mobile number",
+          "keyboard": "default"
+        },
+        {
+          "label": "Password or OTP",
+          "placeholder": "Enter password or otp",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Login",
+        "route": "/doctor/doctor_002_dashboard",
+        "icon": "log-in-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_002_dashboard",
+      "title": "Doctor Dashboard",
+      "kind": "dashboard",
+      "subtitle": "Your consultation overview for today.",
+      "stats": [
+        [
+          "Appointments",
+          "12"
+        ],
+        [
+          "Waiting",
+          "3"
+        ],
+        [
+          "Completed",
+          "8"
+        ],
+        [
+          "Earnings",
+          "₹4.5K"
+        ]
+      ],
+      "actions": [
+        {
+          "label": "My Appointments",
+          "route": "/doctor/doctor_003_my_appointments",
+          "icon": "calendar-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Patient Queue",
+          "route": "/doctor/doctor_004_patient_queue",
+          "icon": "people-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Active Consultation",
+          "route": "/doctor/doctor_005_active_consultation",
+          "icon": "pulse-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Patient History",
+          "route": "/doctor/doctor_006_patient_history",
+          "icon": "folder-open-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Prescription",
+          "route": "/doctor/doctor_007_prescription_builder",
+          "icon": "medical-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Schedule",
+          "route": "/doctor/doctor_008_schedule_availability",
+          "icon": "time-outline",
+          "tone": "primary"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Today’s schedule",
+          "rows": [
+            [
+              "10:30 AM",
+              "Rahul Sharma · Follow-up"
+            ],
+            [
+              "11:00 AM",
+              "Priya Sharma · New Patient"
+            ],
+            [
+              "12:15 PM",
+              "Sumit Mishra · Online"
+            ]
+          ]
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_003_my_appointments",
+      "title": "My Appointments",
+      "kind": "list",
+      "subtitle": "View upcoming, completed and cancelled visits.",
+      "chips": [
+        "Today",
+        "Upcoming",
+        "Completed",
+        "Cancelled"
+      ],
+      "items": [
+        [
+          "Sumit Mishra",
+          "10:30 AM · Hypertension",
+          "Checked-in"
+        ],
+        [
+          "Priya Sharma",
+          "11:00 AM · Chronic Migraine",
+          "Waiting"
+        ],
+        [
+          "Aarav Singh",
+          "12:15 PM · Follow-up",
+          "Upcoming"
+        ]
+      ],
+      "itemRoute": "/doctor/doctor_010_appointment_detail",
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_004_patient_queue",
+      "title": "Patient Queue",
+      "kind": "queue",
+      "subtitle": "Call patients and track consultation status.",
+      "stats": [
+        [
+          "Waiting",
+          "3"
+        ],
+        [
+          "In Consult",
+          "1"
+        ],
+        [
+          "Completed",
+          "8"
+        ]
+      ],
+      "items": [
+        [
+          "Rahul Kumar",
+          "10:30 AM · Token 12",
+          "In Consultation"
+        ],
+        [
+          "Priya Sharma",
+          "10:45 AM · Token 13",
+          "Checked-in"
+        ],
+        [
+          "Sumit Mishra",
+          "11:00 AM · Token 14",
+          "Waiting"
+        ]
+      ],
+      "primary": {
+        "label": "Call Next Patient",
+        "route": "/doctor/doctor_010_appointment_detail",
+        "icon": "play-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_005_active_consultation",
+      "title": "Active Consultation",
+      "kind": "consultation",
+      "subtitle": "Capture symptoms, vitals and clinical decisions.",
+      "stats": [
+        [
+          "BP",
+          "120/80"
+        ],
+        [
+          "Pulse",
+          "72"
+        ],
+        [
+          "Temp",
+          "98.6°F"
+        ],
+        [
+          "Weight",
+          "74 kg"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Chief complaint",
+          "rows": [
+            [
+              "Symptoms",
+              "Fever and headache since 2 days"
+            ],
+            [
+              "Existing diagnosis",
+              "Hypertension"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Update Vitals",
+          "route": "/doctor/doctor_011_update_vitals",
+          "icon": "pulse-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Patient History",
+          "route": "/doctor/doctor_006_patient_history",
+          "icon": "folder-open-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Diagnosis & Notes",
+          "route": "/doctor/doctor_012_diagnosis_clinical_notes",
+          "icon": "document-text-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Prescription",
+          "route": "/doctor/doctor_007_prescription_builder",
+          "icon": "medical-outline",
+          "tone": "primary"
+        }
+      ],
+      "primary": {
+        "label": "Complete Consultation",
+        "route": "/doctor/doctor_014_consultation_summary",
+        "icon": "checkmark-circle-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_006_patient_history",
+      "title": "Patient History",
+      "kind": "detail",
+      "subtitle": "Review medical history, conditions and previous visits.",
+      "sections": [
+        {
+          "title": "Medical history",
+          "rows": [
+            [
+              "Allergies",
+              "Penicillin"
+            ],
+            [
+              "Chronic conditions",
+              "Hypertension"
+            ],
+            [
+              "Past surgery",
+              "Appendectomy · 2018"
+            ]
+          ]
+        },
+        {
+          "title": "Previous visit",
+          "rows": [
+            [
+              "Date",
+              "20 Apr 2026"
+            ],
+            [
+              "Diagnosis",
+              "Viral Fever"
+            ],
+            [
+              "Prescription",
+              "Paracetamol 500mg"
+            ]
+          ]
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_007_prescription_builder",
+      "title": "Prescription Builder",
+      "kind": "form",
+      "subtitle": "Add medicines, dosage and patient instructions.",
+      "fields": [
+        {
+          "label": "Diagnosis",
+          "placeholder": "Enter diagnosis",
+          "keyboard": "default"
+        },
+        {
+          "label": "Medicine name",
+          "placeholder": "Enter medicine name",
+          "keyboard": "default"
+        },
+        {
+          "label": "Dose",
+          "placeholder": "Enter dose",
+          "keyboard": "default"
+        },
+        {
+          "label": "Frequency",
+          "placeholder": "Enter frequency",
+          "keyboard": "default"
+        },
+        {
+          "label": "Timing",
+          "placeholder": "Enter timing",
+          "keyboard": "default"
+        },
+        {
+          "label": "Duration",
+          "placeholder": "Enter duration",
+          "keyboard": "default"
+        },
+        {
+          "label": "Advice / instructions",
+          "placeholder": "Enter advice / instructions",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Generate & Send",
+        "route": "/doctor/doctor_015_prescription_sent",
+        "icon": "send-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Save Draft",
+        "route": "/doctor/doctor_005_active_consultation",
+        "icon": "save-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_008_schedule_availability",
+      "title": "Schedule & Availability",
+      "kind": "calendar",
+      "subtitle": "Manage clinic, online slots and leave.",
+      "chips": [
+        "Clinic Visit",
+        "Online Consultation",
+        "Leave"
+      ],
+      "primary": {
+        "label": "Add Leave / Block Time",
+        "route": "/doctor/doctor_016_add_leave_block",
+        "icon": "add-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_009_profile_management",
+      "title": "Doctor Profile Management",
+      "kind": "profile",
+      "subtitle": "Maintain professional information and availability.",
+      "sections": [
+        {
+          "title": "Professional details",
+          "rows": [
+            [
+              "Doctor ID",
+              "DOC-1001"
+            ],
+            [
+              "Name",
+              "Dr. Anjali Sharma"
+            ],
+            [
+              "Specialization",
+              "Cardiologist"
+            ],
+            [
+              "Experience",
+              "12 years"
+            ],
+            [
+              "Consultation fee",
+              "₹800"
+            ],
+            [
+              "Status",
+              "Available"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Edit Profile",
+          "route": "/doctor/doctor_009_profile_management",
+          "icon": "create-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Change Password",
+          "route": "/doctor/doctor_001_login",
+          "icon": "lock-closed-outline",
+          "tone": "primary"
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_010_appointment_detail",
+      "title": "Appointment Detail",
+      "kind": "detail",
+      "subtitle": "Patient, visit and payment information.",
+      "sections": [
+        {
+          "title": "Patient",
+          "rows": [
+            [
+              "Name",
+              "Rahul Sharma"
+            ],
+            [
+              "Age / Gender",
+              "35 years · Male"
+            ],
+            [
+              "UHID",
+              "UH10001"
+            ]
+          ]
+        },
+        {
+          "title": "Appointment",
+          "rows": [
+            [
+              "Date",
+              "22 May 2026"
+            ],
+            [
+              "Time",
+              "10:30 AM"
+            ],
+            [
+              "Type",
+              "Consultation"
+            ],
+            [
+              "Reason",
+              "Fever and headache"
+            ],
+            [
+              "Payment",
+              "₹500 · Paid"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Patient History",
+          "route": "/doctor/doctor_006_patient_history",
+          "icon": "folder-open-outline",
+          "tone": "primary"
+        }
+      ],
+      "primary": {
+        "label": "Start Consultation",
+        "route": "/doctor/doctor_005_active_consultation",
+        "icon": "play-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_011_update_vitals",
+      "title": "Update Vitals",
+      "kind": "form",
+      "subtitle": "Record the latest patient vitals.",
+      "fields": [
+        {
+          "label": "Temperature (°F)",
+          "placeholder": "98.6",
+          "keyboard": "numeric"
+        },
+        {
+          "label": "Blood pressure",
+          "placeholder": "120 / 80",
+          "keyboard": "default"
+        },
+        {
+          "label": "Pulse (bpm)",
+          "placeholder": "72",
+          "keyboard": "numeric"
+        },
+        {
+          "label": "SpO₂ (%)",
+          "placeholder": "98",
+          "keyboard": "numeric"
+        },
+        {
+          "label": "Weight (kg)",
+          "placeholder": "70",
+          "keyboard": "numeric"
+        },
+        {
+          "label": "Height (cm)",
+          "placeholder": "175",
+          "keyboard": "numeric"
+        }
+      ],
+      "primary": {
+        "label": "Save Vitals",
+        "route": "/doctor/doctor_005_active_consultation",
+        "icon": "save-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_012_diagnosis_clinical_notes",
+      "title": "Diagnosis & Clinical Notes",
+      "kind": "form",
+      "subtitle": "Document diagnosis, notes and treatment plan.",
+      "fields": [
+        {
+          "label": "Diagnosis",
+          "placeholder": "Enter diagnosis",
+          "keyboard": "default"
+        },
+        {
+          "label": "Clinical notes",
+          "placeholder": "Enter clinical notes",
+          "keyboard": "default"
+        },
+        {
+          "label": "Treatment plan",
+          "placeholder": "Enter treatment plan",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Save Notes",
+        "route": "/doctor/doctor_005_active_consultation",
+        "icon": "save-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_013_video_consultation",
+      "title": "Doctor Video Consultation",
+      "kind": "video",
+      "subtitle": "Secure online consultation with patient.",
+      "primary": {
+        "label": "End Call",
+        "route": "/doctor/doctor_014_consultation_summary",
+        "icon": "call-outline",
+        "tone": "danger"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_014_consultation_summary",
+      "title": "Consultation Summary",
+      "kind": "detail",
+      "subtitle": "Review consultation details before completion.",
+      "sections": [
+        {
+          "title": "Summary",
+          "rows": [
+            [
+              "Chief complaint",
+              "Fever and headache"
+            ],
+            [
+              "Vitals",
+              "98.6°F · 120/80 · 72 bpm"
+            ],
+            [
+              "Diagnosis",
+              "Viral Fever"
+            ],
+            [
+              "Medicines",
+              "3 prescribed"
+            ],
+            [
+              "Advice",
+              "Rest, fluids and medication"
+            ]
+          ]
+        }
+      ],
+      "primary": {
+        "label": "Complete Consultation",
+        "route": "/doctor/doctor_002_dashboard",
+        "icon": "checkmark-circle-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_015_prescription_sent",
+      "title": "Prescription Sent Successfully",
+      "kind": "success",
+      "subtitle": "Prescription was delivered to the patient on WhatsApp and SMS.",
+      "primary": {
+        "label": "View Prescription",
+        "route": "/doctor/doctor_007_prescription_builder",
+        "icon": "document-text-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Go to Dashboard",
+        "route": "/doctor/doctor_002_dashboard",
+        "icon": "home-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "doctor",
+      "id": "doctor_016_add_leave_block",
+      "title": "Add Leave / Block Time",
+      "kind": "form",
+      "subtitle": "Block a date or time range in your schedule.",
+      "fields": [
+        {
+          "label": "Type",
+          "placeholder": "Enter type",
+          "keyboard": "default"
+        },
+        {
+          "label": "Date",
+          "placeholder": "Enter date",
+          "keyboard": "default"
+        },
+        {
+          "label": "From time",
+          "placeholder": "Enter from time",
+          "keyboard": "default"
+        },
+        {
+          "label": "To time",
+          "placeholder": "Enter to time",
+          "keyboard": "default"
+        },
+        {
+          "label": "Reason (optional)",
+          "placeholder": "Enter reason (optional)",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Save",
+        "route": "/doctor/doctor_008_schedule_availability",
+        "icon": "save-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "doctor",
+      "id": "shared_006_doctor_notifications",
+      "title": "Doctor Notifications",
+      "kind": "notifications",
+      "subtitle": "Appointments, queue and system updates.",
+      "chips": [
+        "All",
+        "Appointments",
+        "System"
+      ],
+      "items": [
+        [
+          "New Appointment",
+          "Rahul Sharma at 10:30 AM",
+          "10:05 AM"
+        ],
+        [
+          "Patient Checked-in",
+          "Priya Patel is waiting",
+          "10:00 AM"
+        ],
+        [
+          "Reminder",
+          "Your 11:00 AM appointment",
+          "9:50 AM"
+        ],
+        [
+          "Prescription Sent",
+          "Rahul Sharma",
+          "9:45 AM"
+        ]
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "shared_001_splash",
+      "title": "SehatCare",
+      "kind": "splash",
+      "subtitle": "Your trusted health partner, every day.",
+      "primary": {
+        "label": "Continue",
+        "route": "/patient/shared_002_mobile_login",
+        "icon": "arrow-forward-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "patient",
+      "id": "shared_002_mobile_login",
+      "title": "Mobile Login",
+      "kind": "login",
+      "subtitle": "Enter your mobile number to continue.",
+      "fields": [
+        {
+          "label": "Mobile number",
+          "placeholder": "+91 98765 43210",
+          "keyboard": "phone-pad"
+        }
+      ],
+      "primary": {
+        "label": "Send OTP",
+        "route": "/patient/shared_003_otp_verification",
+        "icon": "phone-portrait-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "patient",
+      "id": "shared_003_otp_verification",
+      "title": "OTP Verification",
+      "kind": "otp",
+      "subtitle": "Verify the code sent to your mobile number.",
+      "primary": {
+        "label": "Verify OTP",
+        "route": "/patient/patient_001_create_profile",
+        "icon": "shield-checkmark-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "patient",
+      "id": "patient_001_create_profile",
+      "title": "Create Profile",
+      "kind": "form",
+      "subtitle": "Tell us the basic details for your patient account.",
+      "fields": [
+        {
+          "label": "Full name",
+          "placeholder": "Enter full name",
+          "keyboard": "default"
+        },
+        {
+          "label": "Gender",
+          "placeholder": "Enter gender",
+          "keyboard": "default"
+        },
+        {
+          "label": "Date of birth",
+          "placeholder": "Enter date of birth",
+          "keyboard": "default"
+        },
+        {
+          "label": "Mobile",
+          "placeholder": "Enter mobile",
+          "keyboard": "default"
+        },
+        {
+          "label": "Email",
+          "placeholder": "Enter email",
+          "keyboard": "default"
+        },
+        {
+          "label": "Blood group",
+          "placeholder": "Enter blood group",
+          "keyboard": "default"
+        },
+        {
+          "label": "Address",
+          "placeholder": "Enter address",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Create Profile",
+        "route": "/patient/patient_002_select_location",
+        "icon": "person-add-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_002_select_location",
+      "title": "Select Location",
+      "kind": "search",
+      "subtitle": "Use current location or choose a city.",
+      "items": [
+        [
+          "Noida",
+          "Uttar Pradesh",
+          "Popular"
+        ],
+        [
+          "New Delhi",
+          "Delhi",
+          "Popular"
+        ],
+        [
+          "Gurugram",
+          "Haryana",
+          "Nearby"
+        ],
+        [
+          "Ghaziabad",
+          "Uttar Pradesh",
+          "Nearby"
+        ]
+      ],
+      "primary": {
+        "label": "Use Current Location",
+        "route": "/patient/patient_003_home",
+        "icon": "navigate-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_003_home",
+      "title": "Patient Home",
+      "kind": "dashboard",
+      "subtitle": "Find the right doctor and manage your health.",
+      "stats": [
+        [
+          "Next Visit",
+          "10:30 AM"
+        ],
+        [
+          "Records",
+          "8"
+        ],
+        [
+          "Family",
+          "3"
+        ],
+        [
+          "Offers",
+          "5"
+        ]
+      ],
+      "actions": [
+        {
+          "label": "Find Doctor",
+          "route": "/patient/patient_004_doctor_discovery",
+          "icon": "search-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Online Consult",
+          "route": "/patient/patient_012_online_consult",
+          "icon": "videocam-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Appointments",
+          "route": "/patient/patient_013_appointments",
+          "icon": "calendar-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Health Records",
+          "route": "/patient/patient_016_health_records",
+          "icon": "folder-open-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Notifications",
+          "route": "/patient/patient_022_notifications",
+          "icon": "notifications-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Account",
+          "route": "/patient/patient_017_account",
+          "icon": "person-outline",
+          "tone": "primary"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Upcoming appointment",
+          "rows": [
+            [
+              "Dr. Anjali Sharma",
+              "Cardiologist · Today 10:30 AM"
+            ],
+            [
+              "Clinic",
+              "SehatCare Main Branch"
+            ]
+          ]
+        },
+        {
+          "title": "Recommended doctors",
+          "rows": [
+            [
+              "Dr. Rajesh Patel",
+              "General Physician · 4.8"
+            ],
+            [
+              "Dr. Meera Gupta",
+              "Dermatologist · 4.7"
+            ]
+          ]
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_004_doctor_discovery",
+      "title": "Doctor Search & Discovery",
+      "kind": "search",
+      "subtitle": "Search by specialty, symptom or doctor name.",
+      "chips": [
+        "General Physician",
+        "Cardiologist",
+        "Dermatologist",
+        "Pediatrician"
+      ],
+      "items": [
+        [
+          "Fever or cold",
+          "General Physician",
+          "Popular"
+        ],
+        [
+          "Skin concern",
+          "Dermatologist",
+          "Popular"
+        ],
+        [
+          "Heart health",
+          "Cardiologist",
+          "Specialist"
+        ],
+        [
+          "Child care",
+          "Pediatrician",
+          "Specialist"
+        ]
+      ],
+      "itemRoute": "/patient/patient_005_doctor_listing",
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_005_doctor_listing",
+      "title": "Doctor Listing",
+      "kind": "list",
+      "subtitle": "Compare doctors, availability and fees.",
+      "chips": [
+        "All",
+        "Online",
+        "Today",
+        "Top Rated"
+      ],
+      "items": [
+        [
+          "Dr. Anjali Sharma",
+          "Cardiologist · 12 yrs · ₹800",
+          "Available Today"
+        ],
+        [
+          "Dr. Rajesh Patel",
+          "General Physician · 8 yrs · ₹500",
+          "Available Today"
+        ],
+        [
+          "Dr. Meera Gupta",
+          "Dermatologist · 10 yrs · ₹700",
+          "Tomorrow"
+        ]
+      ],
+      "itemRoute": "/patient/patient_006_doctor_profile",
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_006_doctor_profile",
+      "title": "Doctor Profile",
+      "kind": "profile",
+      "subtitle": "Experience, services, availability and patient reviews.",
+      "sections": [
+        {
+          "title": "Doctor",
+          "rows": [
+            [
+              "Name",
+              "Dr. Anjali Sharma"
+            ],
+            [
+              "Specialization",
+              "Cardiologist"
+            ],
+            [
+              "Experience",
+              "12 years"
+            ],
+            [
+              "Rating",
+              "4.8 · 1,245 reviews"
+            ]
+          ]
+        },
+        {
+          "title": "Consultation",
+          "rows": [
+            [
+              "Clinic fee",
+              "₹800"
+            ],
+            [
+              "Online fee",
+              "₹650"
+            ],
+            [
+              "Next available",
+              "Today · 4:30 PM"
+            ]
+          ]
+        }
+      ],
+      "primary": {
+        "label": "Book Appointment",
+        "route": "/patient/patient_007_select_slot",
+        "icon": "calendar-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_007_select_slot",
+      "title": "Select Appointment Slot",
+      "kind": "calendar",
+      "subtitle": "Choose a date and available consultation time.",
+      "chips": [
+        "Morning",
+        "Afternoon",
+        "Evening"
+      ],
+      "primary": {
+        "label": "Continue",
+        "route": "/patient/patient_008_confirm_appointment",
+        "icon": "arrow-forward-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_008_confirm_appointment",
+      "title": "Confirm Appointment",
+      "kind": "detail",
+      "subtitle": "Review doctor, patient and slot details.",
+      "sections": [
+        {
+          "title": "Appointment",
+          "rows": [
+            [
+              "Doctor",
+              "Dr. Anjali Sharma"
+            ],
+            [
+              "Patient",
+              "Rahul Sharma"
+            ],
+            [
+              "Date",
+              "25 May 2026"
+            ],
+            [
+              "Time",
+              "4:30 PM"
+            ],
+            [
+              "Type",
+              "Clinic Visit"
+            ],
+            [
+              "Fee",
+              "₹800"
+            ]
+          ]
+        }
+      ],
+      "primary": {
+        "label": "Proceed to Payment",
+        "route": "/patient/patient_009_payment_method",
+        "icon": "card-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_009_payment_method",
+      "title": "Payment Method Selection",
+      "kind": "billing",
+      "subtitle": "Choose a secure payment method.",
+      "items": [
+        [
+          "UPI",
+          "Google Pay, PhonePe, Paytm",
+          "Recommended"
+        ],
+        [
+          "Credit / Debit Card",
+          "Visa, Mastercard, RuPay",
+          "Available"
+        ],
+        [
+          "Net Banking",
+          "All major banks",
+          "Available"
+        ],
+        [
+          "Pay at Clinic",
+          "Cash or card at reception",
+          "Available"
+        ]
+      ],
+      "primary": {
+        "label": "Pay Securely",
+        "route": "/patient/patient_028_payment_processing",
+        "icon": "lock-closed-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_010_payment_failed",
+      "title": "Payment Failed",
+      "kind": "error",
+      "subtitle": "Your payment could not be completed.",
+      "primary": {
+        "label": "Retry Payment",
+        "route": "/patient/patient_028_payment_processing",
+        "icon": "refresh-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Change Payment Method",
+        "route": "/patient/patient_009_payment_method",
+        "icon": "card-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "patient",
+      "id": "patient_011_booking_success",
+      "title": "Booking Success",
+      "kind": "success",
+      "subtitle": "Your appointment has been confirmed.",
+      "sections": [
+        {
+          "title": "Booking",
+          "rows": [
+            [
+              "Doctor",
+              "Dr. Anjali Sharma"
+            ],
+            [
+              "Date & time",
+              "25 May 2026 · 4:30 PM"
+            ],
+            [
+              "Booking ID",
+              "SC-APT-2048"
+            ]
+          ]
+        }
+      ],
+      "primary": {
+        "label": "View Appointment",
+        "route": "/patient/patient_021_appointment_detail",
+        "icon": "calendar-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Go to Home",
+        "route": "/patient/patient_003_home",
+        "icon": "home-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "patient",
+      "id": "patient_012_online_consult",
+      "title": "Online Consult",
+      "kind": "dashboard",
+      "subtitle": "Connect with verified doctors from home.",
+      "stats": [
+        [
+          "Available Now",
+          "18"
+        ],
+        [
+          "Specialities",
+          "25+"
+        ],
+        [
+          "Avg. Wait",
+          "8 min"
+        ],
+        [
+          "Rating",
+          "4.8"
+        ]
+      ],
+      "actions": [
+        {
+          "label": "General Physician",
+          "route": "/patient/patient_005_doctor_listing",
+          "icon": "medkit-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Pediatrician",
+          "route": "/patient/patient_005_doctor_listing",
+          "icon": "happy-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Dermatologist",
+          "route": "/patient/patient_005_doctor_listing",
+          "icon": "sparkles-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Mental Wellness",
+          "route": "/patient/patient_005_doctor_listing",
+          "icon": "heart-outline",
+          "tone": "primary"
+        }
+      ],
+      "primary": {
+        "label": "Find Online Doctor",
+        "route": "/patient/patient_005_doctor_listing",
+        "icon": "videocam-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_013_appointments",
+      "title": "My Appointments",
+      "kind": "list",
+      "subtitle": "Upcoming, completed and cancelled appointments.",
+      "chips": [
+        "Upcoming",
+        "Completed",
+        "Cancelled"
+      ],
+      "items": [
+        [
+          "Dr. Anjali Sharma",
+          "Today · 4:30 PM · Clinic Visit",
+          "Confirmed"
+        ],
+        [
+          "Dr. Rajesh Patel",
+          "28 May · 10:00 AM · Online",
+          "Upcoming"
+        ],
+        [
+          "Dr. Meera Gupta",
+          "12 May · 11:15 AM",
+          "Completed"
+        ]
+      ],
+      "itemRoute": "/patient/patient_021_appointment_detail",
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_014_reschedule_appointment",
+      "title": "Reschedule Appointment",
+      "kind": "calendar",
+      "subtitle": "Select a new date and available slot.",
+      "primary": {
+        "label": "Confirm Reschedule",
+        "route": "/patient/patient_021_appointment_detail",
+        "icon": "checkmark-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_015_cancel_appointment",
+      "title": "Cancel Appointment",
+      "kind": "warning",
+      "subtitle": "Tell us why you need to cancel this appointment.",
+      "fields": [
+        {
+          "label": "Cancellation reason",
+          "placeholder": "Enter cancellation reason",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Cancel Appointment",
+        "route": "/patient/patient_013_appointments",
+        "icon": "close-circle-outline",
+        "tone": "danger"
+      },
+      "secondary": {
+        "label": "Keep Appointment",
+        "route": "/patient/patient_021_appointment_detail",
+        "icon": "arrow-back-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "patient",
+      "id": "patient_016_health_records",
+      "title": "Health Records",
+      "kind": "list",
+      "subtitle": "Store and access prescriptions, reports and documents.",
+      "chips": [
+        "All Records",
+        "Reports",
+        "Prescriptions",
+        "Vaccination"
+      ],
+      "items": [
+        [
+          "Blood Test Report",
+          "18 May 2026 · PDF",
+          "Lab Report"
+        ],
+        [
+          "Prescription",
+          "12 May 2026 · Dr. Patel",
+          "Prescription"
+        ],
+        [
+          "Vaccination Certificate",
+          "02 Apr 2026 · PDF",
+          "Certificate"
+        ]
+      ],
+      "primary": {
+        "label": "Upload Record",
+        "route": "/patient/patient_024_upload_health_record",
+        "icon": "cloud-upload-outline",
+        "tone": "primary"
+      },
+      "itemRoute": "/patient/patient_025_record_detail",
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_017_account",
+      "title": "Account",
+      "kind": "profile",
+      "subtitle": "Manage profile, family members and privacy.",
+      "sections": [
+        {
+          "title": "Profile",
+          "rows": [
+            [
+              "Name",
+              "Rahul Sharma"
+            ],
+            [
+              "Mobile",
+              "+91 98765 43210"
+            ],
+            [
+              "Email",
+              "rahul@example.com"
+            ]
+          ]
+        },
+        {
+          "title": "Settings",
+          "rows": [
+            [
+              "Family Members",
+              "3 profiles"
+            ],
+            [
+              "Notifications",
+              "Enabled"
+            ],
+            [
+              "Language",
+              "English"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Edit Profile",
+          "route": "/patient/patient_018_edit_profile",
+          "icon": "create-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Family Members",
+          "route": "/patient/patient_023_family_members",
+          "icon": "people-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Logout",
+          "route": "/patient/patient_019_logout_confirmation",
+          "icon": "log-out-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Delete Account",
+          "route": "/patient/patient_020_delete_account",
+          "icon": "trash-outline",
+          "tone": "danger"
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_018_edit_profile",
+      "title": "Edit Patient Profile",
+      "kind": "form",
+      "subtitle": "Update your personal and contact details.",
+      "fields": [
+        {
+          "label": "Full name",
+          "placeholder": "Enter full name",
+          "keyboard": "default"
+        },
+        {
+          "label": "Gender",
+          "placeholder": "Enter gender",
+          "keyboard": "default"
+        },
+        {
+          "label": "Date of birth",
+          "placeholder": "Enter date of birth",
+          "keyboard": "default"
+        },
+        {
+          "label": "Mobile",
+          "placeholder": "Enter mobile",
+          "keyboard": "default"
+        },
+        {
+          "label": "Email",
+          "placeholder": "Enter email",
+          "keyboard": "default"
+        },
+        {
+          "label": "Blood group",
+          "placeholder": "Enter blood group",
+          "keyboard": "default"
+        },
+        {
+          "label": "Address",
+          "placeholder": "Enter address",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Save Changes",
+        "route": "/patient/patient_017_account",
+        "icon": "save-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_019_logout_confirmation",
+      "title": "Logout Confirmation",
+      "kind": "warning",
+      "subtitle": "Are you sure you want to log out?",
+      "primary": {
+        "label": "Logout",
+        "route": "/patient/shared_002_mobile_login",
+        "icon": "log-out-outline",
+        "tone": "danger"
+      },
+      "secondary": {
+        "label": "Cancel",
+        "route": "/patient/patient_017_account",
+        "icon": "close-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "patient",
+      "id": "patient_020_delete_account",
+      "title": "Delete Account Warning",
+      "kind": "warning",
+      "subtitle": "This permanently removes your profile and app access.",
+      "fields": [
+        {
+          "label": "Type DELETE to confirm",
+          "placeholder": "Enter type delete to confirm",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Permanently Delete",
+        "route": "/patient/shared_002_mobile_login",
+        "icon": "trash-outline",
+        "tone": "danger"
+      },
+      "secondary": {
+        "label": "Cancel & Return",
+        "route": "/patient/patient_017_account",
+        "icon": "arrow-back-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "patient",
+      "id": "patient_021_appointment_detail",
+      "title": "Appointment Detail",
+      "kind": "detail",
+      "subtitle": "Review visit, clinic and payment details.",
+      "sections": [
+        {
+          "title": "Doctor",
+          "rows": [
+            [
+              "Name",
+              "Dr. Anjali Sharma"
+            ],
+            [
+              "Specialization",
+              "Cardiologist"
+            ],
+            [
+              "Clinic",
+              "SehatCare Main Branch"
+            ]
+          ]
+        },
+        {
+          "title": "Appointment",
+          "rows": [
+            [
+              "Date & time",
+              "25 May 2026 · 4:30 PM"
+            ],
+            [
+              "Type",
+              "Clinic Visit"
+            ],
+            [
+              "Status",
+              "Confirmed"
+            ],
+            [
+              "Payment",
+              "₹800 · Paid"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Reschedule",
+          "route": "/patient/patient_014_reschedule_appointment",
+          "icon": "calendar-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Cancel",
+          "route": "/patient/patient_015_cancel_appointment",
+          "icon": "close-circle-outline",
+          "tone": "danger"
+        }
+      ],
+      "primary": {
+        "label": "Join Waiting Room",
+        "route": "/patient/patient_026_waiting_room",
+        "icon": "videocam-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_022_notifications",
+      "title": "Notifications",
+      "kind": "notifications",
+      "subtitle": "Appointment, offer and system updates.",
+      "chips": [
+        "All",
+        "Appointments",
+        "Offers",
+        "System"
+      ],
+      "items": [
+        [
+          "Appointment Confirmed",
+          "Dr. Anjali Sharma · 25 May",
+          "Now"
+        ],
+        [
+          "Reminder",
+          "Your consultation starts in 30 minutes",
+          "10:00 AM"
+        ],
+        [
+          "New Offer",
+          "Save 20% on health checkups",
+          "Yesterday"
+        ]
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_023_family_members",
+      "title": "Family Members",
+      "kind": "list",
+      "subtitle": "Manage health profiles for your family.",
+      "items": [
+        [
+          "Rahul Sharma",
+          "Self · 35 yrs",
+          "Primary"
+        ],
+        [
+          "Meera Sharma",
+          "Wife · 32 yrs",
+          "Active"
+        ],
+        [
+          "Aarav Sharma",
+          "Son · 8 yrs",
+          "Active"
+        ]
+      ],
+      "primary": {
+        "label": "Add Family Member",
+        "route": "/patient/patient_029_add_family_member",
+        "icon": "person-add-outline",
+        "tone": "primary"
+      },
+      "itemRoute": "/patient/patient_030_update_family_member",
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_024_upload_health_record",
+      "title": "Upload Health Record",
+      "kind": "form",
+      "subtitle": "Upload a file or take a photo of the record.",
+      "fields": [
+        {
+          "label": "Family member",
+          "placeholder": "Enter family member",
+          "keyboard": "default"
+        },
+        {
+          "label": "Record type",
+          "placeholder": "Enter record type",
+          "keyboard": "default"
+        },
+        {
+          "label": "File or photo",
+          "placeholder": "Enter file or photo",
+          "keyboard": "default"
+        },
+        {
+          "label": "Record title",
+          "placeholder": "Enter record title",
+          "keyboard": "default"
+        },
+        {
+          "label": "Date",
+          "placeholder": "Enter date",
+          "keyboard": "default"
+        },
+        {
+          "label": "Notes",
+          "placeholder": "Enter notes",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Save Record",
+        "route": "/patient/patient_016_health_records",
+        "icon": "cloud-upload-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_025_record_detail",
+      "title": "Health Record Detail",
+      "kind": "detail",
+      "subtitle": "View, download, print or share the medical record.",
+      "sections": [
+        {
+          "title": "Record",
+          "rows": [
+            [
+              "Title",
+              "Blood Test Report"
+            ],
+            [
+              "Patient",
+              "Rahul Sharma"
+            ],
+            [
+              "Date",
+              "18 May 2026"
+            ],
+            [
+              "Type",
+              "Lab Report"
+            ],
+            [
+              "File",
+              "blood-report.pdf"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Download",
+          "route": "/patient/patient_025_record_detail",
+          "icon": "download-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Share",
+          "route": "/patient/patient_025_record_detail",
+          "icon": "share-social-outline",
+          "tone": "primary"
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_026_waiting_room",
+      "title": "Consultation Waiting Room",
+      "kind": "waiting",
+      "subtitle": "The doctor will join shortly.",
+      "stats": [
+        [
+          "Queue Position",
+          "2"
+        ],
+        [
+          "Estimated Wait",
+          "10–15 min"
+        ],
+        [
+          "Doctor",
+          "Dr. Anjali"
+        ],
+        [
+          "Status",
+          "Online"
+        ]
+      ],
+      "primary": {
+        "label": "Join Video Consultation",
+        "route": "/patient/patient_027_video_consultation",
+        "icon": "videocam-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Cancel Consultation",
+        "route": "/patient/patient_021_appointment_detail",
+        "icon": "close-outline",
+        "tone": "danger"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_027_video_consultation",
+      "title": "Video Consultation",
+      "kind": "video",
+      "subtitle": "Secure video call with your doctor.",
+      "primary": {
+        "label": "End Call",
+        "route": "/patient/patient_021_appointment_detail",
+        "icon": "call-outline",
+        "tone": "danger"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_028_payment_processing",
+      "title": "Processing Payment",
+      "kind": "processing",
+      "subtitle": "Please wait while we process your payment securely.",
+      "primary": {
+        "label": "Simulate Success",
+        "route": "/patient/patient_011_booking_success",
+        "icon": "checkmark-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Simulate Failure",
+        "route": "/patient/patient_010_payment_failed",
+        "icon": "close-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "patient",
+      "id": "patient_029_add_family_member",
+      "title": "Add Family Member",
+      "kind": "form",
+      "subtitle": "Create a linked family health profile.",
+      "fields": [
+        {
+          "label": "Relation",
+          "placeholder": "Enter relation",
+          "keyboard": "default"
+        },
+        {
+          "label": "Full name",
+          "placeholder": "Enter full name",
+          "keyboard": "default"
+        },
+        {
+          "label": "Gender",
+          "placeholder": "Enter gender",
+          "keyboard": "default"
+        },
+        {
+          "label": "Date of birth",
+          "placeholder": "Enter date of birth",
+          "keyboard": "default"
+        },
+        {
+          "label": "Mobile",
+          "placeholder": "Enter mobile",
+          "keyboard": "default"
+        },
+        {
+          "label": "Email",
+          "placeholder": "Enter email",
+          "keyboard": "default"
+        },
+        {
+          "label": "Blood group",
+          "placeholder": "Enter blood group",
+          "keyboard": "default"
+        },
+        {
+          "label": "Notes",
+          "placeholder": "Enter notes",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Save Member",
+        "route": "/patient/patient_023_family_members",
+        "icon": "person-add-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "patient_030_update_family_member",
+      "title": "Update Family Member",
+      "kind": "form",
+      "subtitle": "Update the selected family member profile.",
+      "fields": [
+        {
+          "label": "Relation",
+          "placeholder": "Enter relation",
+          "keyboard": "default"
+        },
+        {
+          "label": "Full name",
+          "placeholder": "Enter full name",
+          "keyboard": "default"
+        },
+        {
+          "label": "Gender",
+          "placeholder": "Enter gender",
+          "keyboard": "default"
+        },
+        {
+          "label": "Date of birth",
+          "placeholder": "Enter date of birth",
+          "keyboard": "default"
+        },
+        {
+          "label": "Mobile",
+          "placeholder": "Enter mobile",
+          "keyboard": "default"
+        },
+        {
+          "label": "Email",
+          "placeholder": "Enter email",
+          "keyboard": "default"
+        },
+        {
+          "label": "Blood group",
+          "placeholder": "Enter blood group",
+          "keyboard": "default"
+        },
+        {
+          "label": "Notes",
+          "placeholder": "Enter notes",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Update Member",
+        "route": "/patient/patient_023_family_members",
+        "icon": "save-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "patient",
+      "id": "shared_004_empty_state",
+      "title": "Nothing Here Yet",
+      "kind": "empty",
+      "subtitle": "There is no information to show right now.",
+      "primary": {
+        "label": "Go to Home",
+        "route": "/patient/patient_003_home",
+        "icon": "home-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "patient",
+      "id": "shared_005_offline_error",
+      "title": "No Internet Connection",
+      "kind": "error",
+      "subtitle": "Check your network connection and try again.",
+      "primary": {
+        "label": "Try Again",
+        "route": "/patient/patient_003_home",
+        "icon": "refresh-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Go to Home",
+        "route": "/patient/patient_003_home",
+        "icon": "home-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_001_login",
+      "title": "Receptionist Login",
+      "kind": "login",
+      "subtitle": "Sign in to manage front-desk operations.",
+      "fields": [
+        {
+          "label": "Email or mobile",
+          "placeholder": "Enter email or mobile",
+          "keyboard": "default"
+        },
+        {
+          "label": "Password",
+          "placeholder": "Enter password",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Login",
+        "route": "/receptionist/receptionist_002_dashboard",
+        "icon": "log-in-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_002_dashboard",
+      "title": "Receptionist Dashboard",
+      "kind": "dashboard",
+      "subtitle": "Reception overview for today.",
+      "stats": [
+        [
+          "Today’s Appts",
+          "42"
+        ],
+        [
+          "Walk-ins",
+          "12"
+        ],
+        [
+          "Checked-in",
+          "18"
+        ],
+        [
+          "Pending Pay",
+          "5"
+        ]
+      ],
+      "actions": [
+        {
+          "label": "Search Patient",
+          "route": "/receptionist/receptionist_003_patient_search",
+          "icon": "search-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Register Walk-in",
+          "route": "/receptionist/receptionist_004_walkin_registration",
+          "icon": "person-add-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Book Appointment",
+          "route": "/receptionist/receptionist_010_book_appointment",
+          "icon": "calendar-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Live Queue",
+          "route": "/receptionist/receptionist_006_live_queue",
+          "icon": "people-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Collect Payment",
+          "route": "/receptionist/receptionist_007_billing_collection",
+          "icon": "cash-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Communications",
+          "route": "/receptionist/receptionist_008_patient_communications",
+          "icon": "chatbubbles-outline",
+          "tone": "primary"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Upcoming arrivals",
+          "rows": [
+            [
+              "10:00 AM",
+              "John Doe · Dr. Smith"
+            ],
+            [
+              "10:15 AM",
+              "Emma Patel · Dr. Gupta"
+            ]
+          ]
+        },
+        {
+          "title": "Pending action",
+          "rows": [
+            [
+              "Collect payment",
+              "Michael R. · Post-consult"
+            ]
+          ]
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_003_patient_search",
+      "title": "Patient Search",
+      "kind": "search",
+      "subtitle": "Search by name, mobile number or UHID.",
+      "chips": [
+        "All Patients",
+        "Recent",
+        "Pending Appointment"
+      ],
+      "items": [
+        [
+          "Anil Kapoor",
+          "UHID SC-24-8901 · 45 yrs",
+          "Existing"
+        ],
+        [
+          "Sneha Patel",
+          "UHID SC-24-7722 · 32 yrs",
+          "Existing"
+        ]
+      ],
+      "actions": [
+        {
+          "label": "Book Appointment",
+          "route": "/receptionist/receptionist_010_book_appointment",
+          "icon": "calendar-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Register Walk-in",
+          "route": "/receptionist/receptionist_004_walkin_registration",
+          "icon": "person-add-outline",
+          "tone": "primary"
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_004_walkin_registration",
+      "title": "Walk-in Registration",
+      "kind": "form",
+      "subtitle": "Register a new walk-in and create a token.",
+      "fields": [
+        {
+          "label": "Mobile number",
+          "placeholder": "Enter mobile number",
+          "keyboard": "default"
+        },
+        {
+          "label": "Full name",
+          "placeholder": "Enter full name",
+          "keyboard": "default"
+        },
+        {
+          "label": "Age",
+          "placeholder": "Enter age",
+          "keyboard": "default"
+        },
+        {
+          "label": "Gender",
+          "placeholder": "Enter gender",
+          "keyboard": "default"
+        },
+        {
+          "label": "Reason / symptoms",
+          "placeholder": "Enter reason / symptoms",
+          "keyboard": "default"
+        },
+        {
+          "label": "Preferred doctor",
+          "placeholder": "Enter preferred doctor",
+          "keyboard": "default"
+        },
+        {
+          "label": "Payment method",
+          "placeholder": "Enter payment method",
+          "keyboard": "default"
+        }
+      ],
+      "primary": {
+        "label": "Register & Generate Token",
+        "route": "/receptionist/receptionist_012_walkin_token_success",
+        "icon": "ticket-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_005_patient_checkin",
+      "title": "Patient Check-in",
+      "kind": "detail",
+      "subtitle": "Verify visit details and assign a queue token.",
+      "sections": [
+        {
+          "title": "Patient",
+          "rows": [
+            [
+              "Name",
+              "Aisha Sharma"
+            ],
+            [
+              "UHID",
+              "P-4921"
+            ],
+            [
+              "Mobile",
+              "+91 98765 43210"
+            ]
+          ]
+        },
+        {
+          "title": "Visit",
+          "rows": [
+            [
+              "Doctor",
+              "Dr. Rajesh Patel"
+            ],
+            [
+              "Time",
+              "10:30 AM"
+            ],
+            [
+              "Type",
+              "Follow-up"
+            ],
+            [
+              "Fee",
+              "₹800"
+            ]
+          ]
+        }
+      ],
+      "primary": {
+        "label": "Confirm Arrival & Generate Token",
+        "route": "/receptionist/receptionist_006_live_queue",
+        "icon": "checkmark-circle-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_006_live_queue",
+      "title": "Live Queue",
+      "kind": "queue",
+      "subtitle": "Manage waiting and in-consultation patients.",
+      "stats": [
+        [
+          "Total",
+          "42"
+        ],
+        [
+          "Waiting",
+          "12"
+        ],
+        [
+          "In Consult",
+          "4"
+        ]
+      ],
+      "items": [
+        [
+          "Aarav Sharma",
+          "Dr. Meera Patel · Room 3",
+          "In Consultation"
+        ],
+        [
+          "Neha Kapoor",
+          "Dr. Rajan · Token 14",
+          "Checked-in"
+        ],
+        [
+          "Vikram Gupta",
+          "Dr. Meera Patel · Token 15",
+          "Waiting"
+        ],
+        [
+          "Priya Singh",
+          "Dr. Gupta · Billing",
+          "Completed"
+        ]
+      ],
+      "primary": {
+        "label": "Collect Payment",
+        "route": "/receptionist/receptionist_007_billing_collection",
+        "icon": "cash-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_007_billing_collection",
+      "title": "Billing Collection",
+      "kind": "billing",
+      "subtitle": "Review charges and collect patient payment.",
+      "stats": [
+        [
+          "Total Amount",
+          "₹2,450"
+        ],
+        [
+          "Consultation",
+          "₹1,500"
+        ],
+        [
+          "Lab Tests",
+          "₹950"
+        ],
+        [
+          "Discount",
+          "₹0"
+        ]
+      ],
+      "items": [
+        [
+          "UPI / QR",
+          "Instant digital payment",
+          "Selected"
+        ],
+        [
+          "Cash",
+          "Collect at counter",
+          "Available"
+        ],
+        [
+          "Card POS",
+          "Debit or credit card",
+          "Available"
+        ],
+        [
+          "Pay Later",
+          "Create unpaid invoice",
+          "Available"
+        ]
+      ],
+      "primary": {
+        "label": "Generate Invoice & Print",
+        "route": "/receptionist/receptionist_013_payment_success_receipt",
+        "icon": "receipt-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_008_patient_communications",
+      "title": "Patient Communications",
+      "kind": "notifications",
+      "subtitle": "Send confirmations, reminders and updates.",
+      "chips": [
+        "All",
+        "Confirmations",
+        "Reminders",
+        "Promotions"
+      ],
+      "items": [
+        [
+          "Appointment Reminder",
+          "Aisha Sharma · Tomorrow 10:30 AM",
+          "Draft"
+        ],
+        [
+          "Reschedule Update",
+          "Rahul Kumar · New time 12:00 PM",
+          "Sent"
+        ],
+        [
+          "Payment Receipt",
+          "Priya Singh · INV-2048",
+          "Sent"
+        ]
+      ],
+      "primary": {
+        "label": "Send Message",
+        "route": "/receptionist/receptionist_008_patient_communications",
+        "icon": "send-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_009_profile",
+      "title": "Receptionist Profile",
+      "kind": "profile",
+      "subtitle": "View shift, branch and account security.",
+      "sections": [
+        {
+          "title": "Profile",
+          "rows": [
+            [
+              "Name",
+              "Sarah Jenkins"
+            ],
+            [
+              "Employee ID",
+              "REC-1001"
+            ],
+            [
+              "Email",
+              "sarah@sehatcare.in"
+            ],
+            [
+              "Department",
+              "Front Desk"
+            ],
+            [
+              "Joining date",
+              "12 Jan 2024"
+            ]
+          ]
+        },
+        {
+          "title": "Shift",
+          "rows": [
+            [
+              "Today",
+              "08:00 AM – 04:00 PM"
+            ],
+            [
+              "Branch",
+              "Main Entrance Desk 2"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Change Password",
+          "route": "/receptionist/receptionist_009_profile",
+          "icon": "lock-closed-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Logout",
+          "route": "/receptionist/receptionist_001_login",
+          "icon": "log-out-outline",
+          "tone": "danger"
+        }
+      ],
+      "showBottomNav": true
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_010_book_appointment",
+      "title": "Book Appointment",
+      "kind": "calendar",
+      "subtitle": "Select patient, doctor and an available time slot.",
+      "chips": [
+        "Day",
+        "Week",
+        "Month"
+      ],
+      "primary": {
+        "label": "Confirm Booking",
+        "route": "/receptionist/receptionist_011_appointment_detail",
+        "icon": "checkmark-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_011_appointment_detail",
+      "title": "Receptionist Appointment Detail",
+      "kind": "detail",
+      "subtitle": "Review appointment and operational status.",
+      "sections": [
+        {
+          "title": "Patient",
+          "rows": [
+            [
+              "Name",
+              "Sumit Mishra"
+            ],
+            [
+              "UHID",
+              "P-98234"
+            ],
+            [
+              "Age",
+              "45 years"
+            ]
+          ]
+        },
+        {
+          "title": "Appointment",
+          "rows": [
+            [
+              "Time",
+              "10:30 AM"
+            ],
+            [
+              "Date",
+              "24 Oct 2026"
+            ],
+            [
+              "Payment",
+              "Paid in full"
+            ],
+            [
+              "Reason",
+              "Follow-up for hypertension"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Reschedule",
+          "route": "/receptionist/receptionist_010_book_appointment",
+          "icon": "calendar-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Cancel",
+          "route": "/receptionist/receptionist_002_dashboard",
+          "icon": "close-circle-outline",
+          "tone": "danger"
+        }
+      ],
+      "primary": {
+        "label": "Check in Patient",
+        "route": "/receptionist/receptionist_005_patient_checkin",
+        "icon": "checkmark-circle-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_012_walkin_token_success",
+      "title": "Walk-in Token / Registration Success",
+      "kind": "success",
+      "subtitle": "Patient registration and token creation completed.",
+      "sections": [
+        {
+          "title": "Token",
+          "rows": [
+            [
+              "Patient",
+              "Sarah Jenkins"
+            ],
+            [
+              "Doctor",
+              "Dr. Emily Chen"
+            ],
+            [
+              "Time",
+              "09:00 AM"
+            ],
+            [
+              "Token",
+              "A-14"
+            ]
+          ]
+        }
+      ],
+      "primary": {
+        "label": "Continue to Check-in",
+        "route": "/receptionist/receptionist_005_patient_checkin",
+        "icon": "checkmark-outline",
+        "tone": "primary"
+      },
+      "secondary": {
+        "label": "Open Live Queue",
+        "route": "/receptionist/receptionist_006_live_queue",
+        "icon": "people-outline",
+        "tone": "ghost"
+      },
+      "showBottomNav": false
+    },
+    {
+      "role": "receptionist",
+      "id": "receptionist_013_payment_success_receipt",
+      "title": "Payment Success / Receipt",
+      "kind": "billing",
+      "subtitle": "Payment received and invoice generated.",
+      "stats": [
+        [
+          "Invoice",
+          "INV-2023-8942"
+        ],
+        [
+          "Total",
+          "₹4,250"
+        ],
+        [
+          "Status",
+          "Paid"
+        ],
+        [
+          "Method",
+          "UPI"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Patient",
+          "rows": [
+            [
+              "Name",
+              "Aarav Sharma"
+            ],
+            [
+              "Mobile",
+              "+91 98765 43210"
+            ]
+          ]
+        },
+        {
+          "title": "Charges",
+          "rows": [
+            [
+              "Initial consultation",
+              "₹1,200"
+            ],
+            [
+              "ECG test",
+              "₹500"
+            ],
+            [
+              "Echocardiogram",
+              "₹2,000"
+            ],
+            [
+              "Tax",
+              "₹550"
+            ]
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Print",
+          "route": "/receptionist/receptionist_013_payment_success_receipt",
+          "icon": "print-outline",
+          "tone": "primary"
+        },
+        {
+          "label": "Share",
+          "route": "/receptionist/receptionist_013_payment_success_receipt",
+          "icon": "share-social-outline",
+          "tone": "primary"
+        }
+      ],
+      "primary": {
+        "label": "Return to Dashboard",
+        "route": "/receptionist/receptionist_002_dashboard",
+        "icon": "home-outline",
+        "tone": "primary"
+      },
+      "showBottomNav": true
+    }
+  ],
+  "bottomTabs": {
+    "patient": [
+      {
+        "label": "Home",
+        "icon": "home-outline",
+        "route": "/patient/patient_003_home"
+      },
+      {
+        "label": "Consult",
+        "icon": "videocam-outline",
+        "route": "/patient/patient_012_online_consult"
+      },
+      {
+        "label": "Appointments",
+        "icon": "calendar-outline",
+        "route": "/patient/patient_013_appointments"
+      },
+      {
+        "label": "Records",
+        "icon": "folder-open-outline",
+        "route": "/patient/patient_016_health_records"
+      },
+      {
+        "label": "Account",
+        "icon": "person-outline",
+        "route": "/patient/patient_017_account"
+      }
+    ],
+    "doctor": [
+      {
+        "label": "Dashboard",
+        "icon": "grid-outline",
+        "route": "/doctor/doctor_002_dashboard"
+      },
+      {
+        "label": "Appointments",
+        "icon": "calendar-outline",
+        "route": "/doctor/doctor_003_my_appointments"
+      },
+      {
+        "label": "Queue",
+        "icon": "people-outline",
+        "route": "/doctor/doctor_004_patient_queue"
+      },
+      {
+        "label": "Schedule",
+        "icon": "time-outline",
+        "route": "/doctor/doctor_008_schedule_availability"
+      },
+      {
+        "label": "Profile",
+        "icon": "person-outline",
+        "route": "/doctor/doctor_009_profile_management"
+      }
+    ],
+    "receptionist": [
+      {
+        "label": "Dashboard",
+        "icon": "grid-outline",
+        "route": "/receptionist/receptionist_002_dashboard"
+      },
+      {
+        "label": "Appointments",
+        "icon": "calendar-outline",
+        "route": "/receptionist/receptionist_010_book_appointment"
+      },
+      {
+        "label": "Queue",
+        "icon": "people-outline",
+        "route": "/receptionist/receptionist_006_live_queue"
+      },
+      {
+        "label": "Profile",
+        "icon": "person-outline",
+        "route": "/receptionist/receptionist_009_profile"
+      }
+    ],
+    "admin": [
+      {
+        "label": "Dashboard",
+        "icon": "grid-outline",
+        "route": "/admin/admin_005_dashboard"
+      },
+      {
+        "label": "Appointments",
+        "icon": "calendar-outline",
+        "route": "/admin/admin_007_appointment_management"
+      },
+      {
+        "label": "Patients",
+        "icon": "people-outline",
+        "route": "/admin/admin_009_patient_management"
+      },
+      {
+        "label": "Billing",
+        "icon": "receipt-outline",
+        "route": "/admin/admin_033_billing_invoice_list"
+      },
+      {
+        "label": "More",
+        "icon": "menu-outline",
+        "route": "/admin/admin_029_settings_configuration"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+SEHATCARE REACT NATIVE - FULL SOURCE V4
+
+This is the complete source package, not only a routing patch.
+It contains:
+- package.json and Expo configuration
+- app launcher and role routes
+- src components, context, services, theme and types
+- 102-screen manifest
+- all design-reference images
+- flow documents and API binding guide
+
+Run on Windows PowerShell:
+
+1. Open this extracted SehatCare-React-Native folder.
+2. Run:
+   powershell -ExecutionPolicy Bypass -File .\VERIFY-PROJECT.ps1
+3. Then run:
+   powershell -ExecutionPolicy Bypass -File .\START-WEB.ps1
+
+The browser URL is normally:
+http://localhost:8081
+
+Direct route tests:
+http://localhost:8081/patient/shared_001_splash
+http://localhost:8081/doctor/doctor_001_login
+http://localhost:8081/receptionist/receptionist_001_login
+http://localhost:8081/admin/admin_001_login

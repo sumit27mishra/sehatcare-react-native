@@ -1,0 +1,516 @@
+SEHATCARE CLINIC / HOSPITAL ADMIN
+COMPLETE SCREEN FLOW WITH SCREEN NAMES
+
+============================================================
+1. AUTHENTICATION AND ACCOUNT RECOVERY FLOW
+============================================================
+
+1. admin_001_login.png
+   Screen Name: Clinic Admin Login
+   Flow:
+   Login
+   -> Enter email/mobile and password
+   -> Two-Factor Verification
+   -> Admin Dashboard
+
+2. admin_002_forgot_password.png
+   Screen Name: Forgot Password
+   Flow:
+   Login -> Forgot Password
+   -> Enter registered email/mobile
+   -> Receive reset link or OTP
+   -> Reset Password
+
+3. admin_003_reset_password.png
+   Screen Name: Reset Password
+   Flow:
+   Reset Password
+   -> Enter new password
+   -> Confirm password
+   -> Return to Login
+
+4. admin_004_two_factor_verification.png
+   Screen Name: Two-Factor Verification
+   Flow:
+   Login
+   -> Enter verification code
+   -> Verify & Continue
+   -> Admin Dashboard
+
+5. admin_027_change_password.png
+   Screen Name: Change Password
+   Flow:
+   Settings / Admin Profile
+   -> Enter current and new password
+   -> Save password
+
+
+============================================================
+2. ADMIN DASHBOARD AND GLOBAL NAVIGATION
+============================================================
+
+6. admin_005_dashboard.png
+   Screen Name: Provider Admin Dashboard
+   Main Entry Points:
+   -> Appointments
+   -> Live Reception Queue
+   -> Patients
+   -> Doctors
+   -> Staff
+   -> Billing
+   -> Branches
+   -> Notifications
+   -> Reports & Analytics
+   -> Settings & Security
+
+7. admin_020_branch_switcher.png
+   Screen Name: Branch Context Header / Branch Switcher
+   Flow:
+   Any Admin Screen
+   -> Select current clinic/branch
+   -> Reload dashboard and operational data for selected branch
+
+8. admin_028_global_search.png
+   Screen Name: Global Search
+   Search Across:
+   -> Patients
+   -> Doctors
+   -> Staff
+   -> Appointments
+   -> Invoices
+   -> Branches
+
+
+============================================================
+3. APPOINTMENT MANAGEMENT FLOW
+============================================================
+
+Admin Dashboard
+-> Appointment Calendar or Appointment Management
+-> Create/Edit Appointment
+-> Appointment Detail
+-> Edit, Reschedule, Cancel, Check-in, or Open Queue
+
+9. admin_006_appointment_calendar.png
+   Screen Name: Appointment Calendar
+   Actions:
+   -> View appointments by date
+   -> Select appointment
+   -> Create new appointment
+
+10. admin_007_appointment_management.png
+    Screen Name: Appointment Management
+    Actions:
+    -> Search and filter appointments
+    -> Open appointment details
+    -> Create appointment
+    -> Update appointment status
+
+11. admin_030_create_edit_appointment.png
+    Screen Name: Create / Edit Appointment
+    Flow:
+    -> Select existing or new patient
+    -> Select doctor, branch, date, time, and consultation type
+    -> Save appointment
+    -> Appointment Detail
+
+12. admin_031_appointment_detail.png
+    Screen Name: Admin Appointment Detail
+    Actions:
+    -> Edit
+    -> Reschedule
+    -> Cancel
+    -> Review doctor, patient, payment, and visit details
+
+13. admin_008_live_reception_queue.png
+    Screen Name: Live Reception Queue
+    Actions:
+    -> View waiting and in-consultation patients
+    -> Call next patient
+    -> Monitor token and wait time
+
+
+============================================================
+4. PATIENT MANAGEMENT FLOW
+============================================================
+
+Admin Dashboard
+-> Patient Management
+-> Patient Profile Detail
+-> Uploaded Reports or Follow-up Management
+
+14. admin_009_patient_management.png
+    Screen Name: Patient Management
+    Actions:
+    -> Search and filter patients
+    -> Add patient
+    -> Open patient profile
+
+15. admin_010_patient_profile_detail.png
+    Screen Name: Patient Profile Detail
+    Sections:
+    -> Overview
+    -> Medical history
+    -> Appointments
+    -> Files and reports
+
+16. admin_011_uploaded_reports_viewer.png
+    Screen Name: Uploaded Reports Viewer
+    Actions:
+    -> View patient reports
+    -> Open report details
+    -> Download or share report
+
+17. admin_012_followup_management.png
+    Screen Name: Follow-up Management
+    Actions:
+    -> View pending and completed follow-ups
+    -> Assign follow-up
+    -> Send reminder
+    -> Mark completed
+
+
+============================================================
+5. DOCTOR MANAGEMENT FLOW
+============================================================
+
+Admin Dashboard
+-> Doctor Management
+-> Add/Edit Doctor
+-> Doctor Reports
+
+18. admin_013_doctor_management.png
+    Screen Name: Doctor Management
+    Actions:
+    -> Search doctors
+    -> View doctor profile
+    -> Add doctor
+    -> Edit doctor
+
+19. admin_014_add_edit_doctor.png
+    Screen Name: Add / Edit Doctor
+    Data:
+    -> Personal details
+    -> Specialization and qualification
+    -> Contact information
+    -> Department and branch assignment
+    -> Consultation fee
+
+20. admin_015_doctor_reports.png
+    Screen Name: Doctor Reports
+    Metrics:
+    -> Appointments
+    -> Completed consultations
+    -> No-shows
+    -> Patient count
+    -> Average rating
+
+
+============================================================
+6. STAFF MANAGEMENT FLOW
+============================================================
+
+Admin Dashboard
+-> Staff Management
+-> Add/Edit Staff
+
+21. admin_016_staff_management.png
+    Screen Name: Staff Management
+    Actions:
+    -> Search staff
+    -> Add staff
+    -> Edit staff
+    -> Activate or deactivate account
+
+22. admin_017_add_edit_staff.png
+    Screen Name: Add / Edit Staff
+    Data:
+    -> Name and contact details
+    -> Role and department
+    -> Branch assignment
+    -> Login and access status
+
+
+============================================================
+7. CLINIC AND BRANCH MANAGEMENT FLOW
+============================================================
+
+Admin Dashboard
+-> Clinic Profile
+-> Branch Management
+-> Add/Edit Branch
+-> Switch Branch
+
+23. admin_018_clinic_profile.png
+    Screen Name: Clinic Profile Management
+    Data:
+    -> Clinic name and logo
+    -> Contact details
+    -> Address
+    -> Tax and registration details
+    -> About clinic
+
+24. admin_019_branch_management.png
+    Screen Name: Branch Management
+    Actions:
+    -> View active and inactive branches
+    -> Add branch
+    -> Edit branch
+    -> Activate or deactivate branch
+
+25. admin_032_add_edit_branch.png
+    Screen Name: Add / Edit Branch
+    Data:
+    -> Branch name and code
+    -> Address
+    -> State and city
+    -> Operating status
+
+26. admin_020_branch_switcher.png
+    Screen Name: Branch Switcher
+    Flow:
+    -> Select branch
+    -> Apply branch context to appointments, queue, billing, staff, and reports
+
+
+============================================================
+8. BILLING, INVOICE, PAYMENT AND REFUND FLOW
+============================================================
+
+Admin Dashboard
+-> Billing & Invoice List
+-> Invoice Detail
+-> Payment / Refund Detail
+
+27. admin_033_billing_invoice_list.png
+    Screen Name: Billing & Invoice List
+    Sections:
+    -> All invoices
+    -> Paid
+    -> Unpaid
+    Actions:
+    -> Search invoice
+    -> Create invoice
+    -> Open invoice
+
+28. admin_021_invoice_detail.png
+    Screen Name: Invoice Detail
+    Actions:
+    -> Review line items, total, paid amount, and payment method
+    -> View payment
+    -> Print or share invoice
+
+29. admin_034_payment_refund_detail.png
+    Screen Name: Payment / Refund Detail
+    Actions:
+    -> Review payment information
+    -> Verify payment status
+    -> Initiate refund
+
+
+============================================================
+9. NOTIFICATION AND COMMUNICATION FLOW
+============================================================
+
+Admin Dashboard
+-> Notification Center
+-> Notification Management
+-> Create/Edit Notification Rule
+
+30. admin_022_notification_center.png
+    Screen Name: Notification Center
+    Categories:
+    -> System
+    -> Appointments
+    -> Billing
+    -> Operational notifications
+
+31. admin_023_notification_management.png
+    Screen Name: Notification Management
+    Actions:
+    -> Enable or disable reminder types
+    -> Manage patient alerts
+    -> Manage promotional notifications
+    -> Open rule editor
+
+32. admin_036_notification_rule_editor.png
+    Screen Name: Create / Edit Notification Rule
+    Data:
+    -> Rule name
+    -> Notification type
+    -> Trigger event
+    -> Recipient
+    -> Active status
+
+
+============================================================
+10. REPORTS AND ANALYTICS FLOW
+============================================================
+
+33. admin_024_reports_analytics.png
+    Screen Name: Reports & Analytics
+    Metrics:
+    -> Revenue
+    -> Appointments
+    -> New patients
+    -> Top services
+    Actions:
+    -> Select reporting period
+    -> Open detailed report
+    -> Export report
+
+
+============================================================
+11. ROLES, PERMISSIONS AND AUDIT FLOW
+============================================================
+
+Admin Dashboard
+-> Settings & Security
+-> Roles & Permissions
+-> Create/Edit Role
+-> Audit Logs
+
+34. admin_025_roles_permissions.png
+    Screen Name: Roles & Permissions
+    Actions:
+    -> View system roles
+    -> Review access levels
+    -> Create role
+    -> Edit role
+
+35. admin_035_create_edit_role.png
+    Screen Name: Create / Edit Role
+    Data:
+    -> Role name and description
+    -> Dashboard access
+    -> Patient management access
+    -> Appointment management access
+    -> Billing access
+    -> Reports access
+
+36. admin_026_audit_logs.png
+    Screen Name: Audit Logs
+    Tracks:
+    -> User login and security actions
+    -> Record creation and updates
+    -> Permission changes
+    -> Billing and refund actions
+
+
+============================================================
+12. SETTINGS AND ADMIN PROFILE FLOW
+============================================================
+
+37. admin_029_settings_configuration.png
+    Screen Name: Settings & Configuration
+    Sections:
+    -> General settings
+    -> Appointment settings
+    -> Billing settings
+    -> Notification settings
+    -> Integration settings
+    -> Backup and restore
+
+38. admin_037_admin_profile.png
+    Screen Name: Clinic Admin Profile
+    Actions:
+    -> View admin account
+    -> Edit name, email, and mobile number
+    -> Open Change Password
+
+
+============================================================
+13. FINAL CLINIC ADMIN NAVIGATION
+============================================================
+
+Recommended bottom navigation:
+
+1. Dashboard
+2. Appointments
+3. Patients
+4. Billing
+5. More
+
+The More section opens:
+-> Doctors
+-> Staff
+-> Queue
+-> Branches
+-> Notifications
+-> Reports
+-> Settings
+-> Admin Profile
+
+
+============================================================
+14. COMPLETE END-TO-END ADMIN FLOW
+============================================================
+
+Clinic Admin Login
+-> Two-Factor Verification
+-> Provider Admin Dashboard
+
+Provider Admin Dashboard
+├─ Appointments
+│  ├─ Appointment Calendar
+│  ├─ Appointment Management
+│  ├─ Create/Edit Appointment
+│  ├─ Appointment Detail
+│  └─ Live Reception Queue
+│
+├─ Patients
+│  ├─ Patient Management
+│  ├─ Patient Profile Detail
+│  ├─ Uploaded Reports Viewer
+│  └─ Follow-up Management
+│
+├─ Doctors
+│  ├─ Doctor Management
+│  ├─ Add/Edit Doctor
+│  └─ Doctor Reports
+│
+├─ Staff
+│  ├─ Staff Management
+│  └─ Add/Edit Staff
+│
+├─ Clinic / Branches
+│  ├─ Clinic Profile
+│  ├─ Branch Management
+│  ├─ Add/Edit Branch
+│  └─ Branch Switcher
+│
+├─ Billing
+│  ├─ Billing & Invoice List
+│  ├─ Invoice Detail
+│  └─ Payment / Refund Detail
+│
+├─ Notifications
+│  ├─ Notification Center
+│  ├─ Notification Management
+│  └─ Create/Edit Notification Rule
+│
+├─ Reports & Analytics
+│
+└─ Settings & Security
+   ├─ Roles & Permissions
+   ├─ Create/Edit Role
+   ├─ Audit Logs
+   ├─ Settings & Configuration
+   ├─ Change Password
+   └─ Admin Profile
+
+
+============================================================
+15. PACKAGE SUMMARY
+============================================================
+
+29 existing usable Clinic Admin screens
+8 newly designed missing Clinic Admin screens
+1 Doctor-role screen moved out of the Admin package
+2 Super Admin screens reserved for the next role
+
+Total Clinic Admin image screens: 37
+
+Note:
+The ZIP preserves the original uploaded UI references and adds the accepted
+missing-screen designs using standardized development-friendly filenames.

@@ -1,0 +1,347 @@
+SEHATCARE DOCTOR APP
+COMPLETE SCREEN FLOW WITH SCREEN NAMES
+
+============================================================
+1. DOCTOR LOGIN AND DASHBOARD FLOW
+============================================================
+
+1. doctor_001_login.png
+   Screen Name: Doctor Login
+   Flow:
+   Doctor Login
+   -> Enter registered email/mobile number and password
+   -> Successful authentication
+   -> Doctor Dashboard
+
+2. doctor_002_dashboard.png
+   Screen Name: Doctor Dashboard
+   Main Entry Points:
+   -> My Appointments
+   -> Patient Queue
+   -> Active Consultations
+   -> Patient History
+   -> Prescriptions
+   -> Schedule & Availability
+   -> Notifications
+   -> Doctor Profile
+
+
+============================================================
+2. APPOINTMENT MANAGEMENT FLOW
+============================================================
+
+Doctor Dashboard
+-> My Appointments
+-> Appointment Detail
+-> Patient History or Start Consultation
+
+3. doctor_003_my_appointments.png
+   Screen Name: My Appointments
+   Sections:
+   -> Upcoming Appointments
+   -> Completed Appointments
+   -> Cancelled Appointments
+   Actions:
+   -> Open Appointment Detail
+   -> View Patient History
+   -> Start Consultation when appointment is ready
+
+4. doctor_010_appointment_detail.png
+   Screen Name: Appointment Detail
+   Information:
+   -> Patient details
+   -> Appointment date and time
+   -> Visit type and duration
+   -> Reason for visit
+   -> Payment status
+   Actions:
+   -> Start Consultation
+   -> Open Patient History
+
+
+============================================================
+3. PATIENT QUEUE FLOW
+============================================================
+
+Doctor Dashboard
+-> Patient Queue
+-> Select or Call Next Patient
+-> Appointment Detail
+-> Active Consultation
+
+5. doctor_004_patient_queue.png
+   Screen Name: Patient Queue
+   Sections:
+   -> Waiting
+   -> In Consultation
+   -> Completed
+   Actions:
+   -> View waiting time and token
+   -> Call Next Patient
+   -> Open patient/appointment details
+
+
+============================================================
+4. ACTIVE CONSULTATION FLOW
+============================================================
+
+Appointment Detail or Patient Queue
+-> Active Consultation
+-> Update Vitals
+-> Patient History
+-> Diagnosis & Clinical Notes
+-> Prescription Builder
+-> Consultation Summary
+-> Complete Consultation
+
+6. doctor_005_active_consultation.png
+   Screen Name: Active Consultation
+   Information:
+   -> Patient identity
+   -> Consultation timer/status
+   -> Chief complaint
+   -> Current vitals
+   -> Existing diagnosis
+   Quick Actions:
+   -> Update Vitals
+   -> View Patient History
+   -> Add Diagnosis and Clinical Notes
+   -> Create Prescription
+   -> Complete Consultation
+
+7. doctor_011_update_vitals.png
+   Screen Name: Update Vitals
+   Fields:
+   -> Temperature
+   -> Blood pressure
+   -> Pulse
+   -> Oxygen saturation (SpO2)
+   -> Weight
+   -> Height
+   Flow:
+   Save Vitals
+   -> Return to Active Consultation
+
+8. doctor_006_patient_history.png
+   Screen Name: Patient History
+   Sections:
+   -> Medical history
+   -> Allergies
+   -> Chronic conditions
+   -> Past surgeries
+   -> Current medications
+   -> Family history
+   -> Previous visits
+   -> Previous prescriptions and reports
+
+9. doctor_012_diagnosis_clinical_notes.png
+   Screen Name: Diagnosis & Clinical Notes
+   Fields:
+   -> Diagnosis
+   -> Clinical notes
+   -> Treatment plan
+   Flow:
+   Save Notes
+   -> Return to Active Consultation
+
+10. doctor_007_prescription_builder.png
+    Screen Name: Prescription Builder
+    Fields and Actions:
+    -> Enter diagnosis
+    -> Add one or more medicines
+    -> Configure dose, frequency, timing, and duration
+    -> Add advice/instructions for patient
+    -> Save Draft
+    -> Generate and Send Prescription
+
+11. doctor_014_consultation_summary.png
+    Screen Name: Consultation Summary
+    Summary Includes:
+    -> Chief complaint
+    -> Vitals
+    -> Diagnosis
+    -> Prescribed medicines
+    -> Clinical advice
+    Actions:
+    -> Return and edit information
+    -> Complete Consultation
+
+12. doctor_015_prescription_sent.png
+    Screen Name: Prescription Sent Successfully
+    Flow:
+    Generate and Send Prescription
+    -> Prescription delivered to patient
+    -> View Prescription or Go to Dashboard
+
+
+============================================================
+5. ONLINE VIDEO CONSULTATION FLOW
+============================================================
+
+Doctor Dashboard / My Appointments
+-> Online Appointment Detail
+-> Start Video Consultation
+-> Doctor Video Consultation
+-> Active Consultation Notes
+-> Prescription Builder
+-> Consultation Summary
+-> Complete Consultation
+
+13. doctor_013_video_consultation.png
+    Screen Name: Doctor Video Consultation
+    Actions:
+    -> Turn camera on/off
+    -> Mute/unmute microphone
+    -> Open consultation chat
+    -> View patient information
+    -> End call
+
+
+============================================================
+6. SCHEDULE AND AVAILABILITY FLOW
+============================================================
+
+Doctor Dashboard
+-> Schedule & Availability
+-> Select date
+-> View available/booked slots
+-> Add Leave or Block Time
+
+14. doctor_008_schedule_availability.png
+    Screen Name: Schedule & Availability
+    Actions:
+    -> Navigate calendar
+    -> Review available and booked slots
+    -> Add Leave / Block Time
+
+15. doctor_016_add_leave_block.png
+    Screen Name: Add Leave / Block Time
+    Fields:
+    -> Leave or Block Time type
+    -> Date
+    -> From time
+    -> To time
+    -> Reason
+    Flow:
+    Save
+    -> Updated Schedule & Availability
+
+
+============================================================
+7. NOTIFICATIONS FLOW
+============================================================
+
+Doctor Dashboard
+-> Notifications
+-> Open appointment, queue, payment, reminder, or prescription event
+
+16. shared_006_doctor_notifications.png
+    Screen Name: Doctor Notifications
+    Categories:
+    -> All
+    -> Appointments
+    -> System
+    Example Events:
+    -> New appointment
+    -> Patient checked in
+    -> Upcoming appointment reminder
+    -> Prescription sent
+    -> Schedule updated
+
+
+============================================================
+8. DOCTOR PROFILE FLOW
+============================================================
+
+Doctor Dashboard / Bottom Navigation
+-> Doctor Profile Management
+-> View or update profile information
+-> Change password
+
+17. doctor_009_profile_management.png
+    Screen Name: Doctor Profile Management
+    Information:
+    -> Doctor ID
+    -> Name and qualification
+    -> Specialization
+    -> Email and mobile number
+    -> Experience
+    -> Consultation fee
+    -> Availability status
+    Actions:
+    -> Edit profile
+    -> Change password
+
+
+============================================================
+9. RECOMMENDED DOCTOR BOTTOM NAVIGATION
+============================================================
+
+Use the same bottom navigation consistently:
+
+1. Dashboard
+2. Appointments
+3. Patients / Queue
+4. Schedule
+5. Profile
+
+Notifications should remain accessible from the top-right bell icon.
+
+
+============================================================
+10. COMPLETE END-TO-END DOCTOR FLOW
+============================================================
+
+Doctor Login
+-> Doctor Dashboard
+
+Doctor Dashboard
+├─ My Appointments
+│  -> Appointment Detail
+│  -> Patient History
+│  -> Start Consultation
+│
+├─ Patient Queue
+│  -> Call Next Patient
+│  -> Appointment Detail
+│  -> Active Consultation
+│
+├─ Active Consultation
+│  -> Update Vitals
+│  -> Patient History
+│  -> Diagnosis & Clinical Notes
+│  -> Prescription Builder
+│  -> Consultation Summary
+│  -> Complete Consultation
+│
+├─ Online Consultation
+│  -> Appointment Detail
+│  -> Doctor Video Consultation
+│  -> Diagnosis / Prescription
+│  -> Consultation Summary
+│
+├─ Schedule & Availability
+│  -> Add Leave / Block Time
+│
+├─ Notifications
+│  -> Open relevant operational record
+│
+└─ Doctor Profile
+   -> Edit Profile
+   -> Change Password
+
+
+============================================================
+TOTAL UNIQUE IMAGE SCREENS IN THIS PACKAGE
+============================================================
+
+9 approved existing Doctor screens
+7 newly designed Doctor screens
+1 shared Doctor notification screen
+
+Total final screens: 17
+
+Archived separately:
+- doctor_prescription_builder_old.png
+  This is an older alternative design. The refined prescription
+  builder is used in the final Doctor flow.

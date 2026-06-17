@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "SehatCare",
+    "slug": "sehatcare-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "sehatcare",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"],
+    "ios": {"supportsTablet": true},
+    "android": {"adaptiveIcon": {"backgroundColor": "#F4FBF8"}},
+    "web": {"bundler": "metro"},
+    "extra": {"router": {"origin": false}}
+  }
+}

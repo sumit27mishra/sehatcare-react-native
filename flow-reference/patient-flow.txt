@@ -1,0 +1,406 @@
+SEHATCARE PATIENT APP
+COMPLETE SCREEN FLOW WITH SCREEN NAMES
+
+============================================================
+1. APP ONBOARDING AND AUTHENTICATION FLOW
+============================================================
+
+1. shared_001_splash.png
+   Screen Name: Splash Screen
+   Flow:
+   Splash Screen
+   -> Check saved login/session
+   -> If user is not logged in, open Mobile Login
+   -> If user is logged in, open Patient Home
+
+2. shared_002_mobile_login.png
+   Screen Name: Mobile Login
+   Flow:
+   Mobile Login
+   -> Enter mobile number
+   -> Send OTP
+   -> OTP Verification
+
+3. shared_003_otp_verification.png
+   Screen Name: OTP Verification
+   Flow:
+   OTP Verification
+   -> Verify OTP
+   -> New user: Create Profile
+   -> Existing user: Patient Home
+
+4. patient_001_create_profile.png
+   Screen Name: Create Profile
+   Flow:
+   Create Profile
+   -> Enter patient details
+   -> Save profile
+   -> Select Location
+
+5. patient_002_select_location.png
+   Screen Name: Select Location
+   Flow:
+   Select Location
+   -> Use current location or choose city
+   -> Patient Home
+
+6. patient_003_home.png
+   Screen Name: Patient Home
+   Main Entry Points:
+   -> Find Doctor
+   -> Online Consult
+   -> Appointments
+   -> Health Records
+   -> Notifications
+   -> Account
+
+
+============================================================
+2. DOCTOR DISCOVERY AND CLINIC APPOINTMENT BOOKING FLOW
+============================================================
+
+Patient Home
+-> Doctor Search & Discovery
+-> Doctor Listing
+-> Doctor Profile
+-> Select Slot
+-> Confirm Appointment
+-> Payment Method
+-> Payment Processing
+-> Booking Success or Payment Failed
+-> Appointment Detail
+
+7. patient_004_doctor_discovery.png
+   Screen Name: Doctor Search & Discovery
+
+8. patient_005_doctor_listing.png
+   Screen Name: Doctor Listing
+
+9. patient_006_doctor_profile.png
+   Screen Name: Doctor Profile
+
+10. patient_007_select_slot.png
+    Screen Name: Select Appointment Slot
+
+11. patient_008_confirm_appointment.png
+    Screen Name: Confirm Appointment
+
+12. patient_009_payment_method.png
+    Screen Name: Payment Method Selection
+
+13. patient_028_payment_processing.png
+    Screen Name: Payment Processing
+    Flow:
+    -> Payment successful: Booking Success
+    -> Payment unsuccessful: Payment Failed
+
+14. patient_010_payment_failed.png
+    Screen Name: Payment Failed
+    Actions:
+    -> Retry Payment
+    -> Change Payment Method
+    -> Go Back
+
+15. patient_011_booking_success.png
+    Screen Name: Booking Success
+    Actions:
+    -> View Appointment
+    -> Go to Home
+
+16. patient_021_appointment_detail.png
+    Screen Name: Appointment Detail
+    Actions:
+    -> Join Queue or Join Consultation
+    -> Reschedule
+    -> Cancel
+    -> View clinic and payment details
+
+
+============================================================
+3. ONLINE CONSULTATION FLOW
+============================================================
+
+Patient Home
+-> Online Consult
+-> Doctor Listing filtered for online doctors
+-> Doctor Profile
+-> Select Slot
+-> Confirm Appointment
+-> Payment Method
+-> Payment Processing
+-> Booking Success
+-> Consultation Waiting Room
+-> Video Consultation
+-> Appointment Detail / Prescription / Records
+
+17. patient_012_online_consult.png
+    Screen Name: Online Consult
+
+18. patient_005_doctor_listing.png
+    Screen Name: Online Doctor Listing
+    Note: Same listing screen with online-consult filters
+
+19. patient_006_doctor_profile.png
+    Screen Name: Doctor Profile
+
+20. patient_007_select_slot.png
+    Screen Name: Select Online Consultation Slot
+
+21. patient_008_confirm_appointment.png
+    Screen Name: Confirm Online Consultation
+
+22. patient_009_payment_method.png
+    Screen Name: Payment Method Selection
+
+23. patient_028_payment_processing.png
+    Screen Name: Payment Processing
+
+24. patient_011_booking_success.png
+    Screen Name: Online Consultation Booking Success
+
+25. patient_026_waiting_room.png
+    Screen Name: Consultation Waiting Room
+    Flow:
+    -> Wait for doctor
+    -> Doctor becomes available
+    -> Join Video Consultation
+
+26. patient_027_video_consultation.png
+    Screen Name: Video Consultation
+    Actions:
+    -> Mute or unmute
+    -> Turn video on or off
+    -> Open chat
+    -> End call
+
+
+============================================================
+4. MY APPOINTMENTS FLOW
+============================================================
+
+Patient Home or Bottom Navigation
+-> My Appointments
+-> Appointment Detail
+-> Reschedule or Cancel
+
+27. patient_013_appointments.png
+    Screen Name: My Appointments
+    Sections:
+    -> Upcoming
+    -> Completed
+    -> Cancelled
+
+28. patient_021_appointment_detail.png
+    Screen Name: Appointment Detail
+
+29. patient_014_reschedule_appointment.png
+    Screen Name: Reschedule Appointment
+
+30. patient_015_cancel_appointment.png
+    Screen Name: Cancel Appointment
+
+
+============================================================
+5. NOTIFICATIONS FLOW
+============================================================
+
+Patient Home
+-> Notifications
+-> Select notification
+-> Open relevant Appointment, Record, Offer, or System screen
+
+31. patient_022_notifications.png
+    Screen Name: Notifications
+    Categories:
+    -> All
+    -> Appointments
+    -> Offers
+    -> System
+
+
+============================================================
+6. HEALTH RECORDS FLOW
+============================================================
+
+Patient Home or Bottom Navigation
+-> Health Records
+-> Upload Health Record or Open Record
+-> Record Detail
+-> Download, View Full Screen, Print, or Share
+
+32. patient_016_health_records.png
+    Screen Name: Health Records
+
+33. patient_024_upload_health_record.png
+    Screen Name: Upload Health Record
+    Steps:
+    -> Select family member
+    -> Select record type
+    -> Upload file or take photo
+    -> Enter details
+    -> Save record
+
+34. patient_025_record_detail.png
+    Screen Name: Health Record Detail
+    Actions:
+    -> Download
+    -> View Full Screen
+    -> Print or Share
+
+
+============================================================
+7. ACCOUNT AND PROFILE FLOW
+============================================================
+
+Patient Home or Bottom Navigation
+-> Account
+-> Edit Profile
+-> Family Members
+-> Add or Update Family Member
+-> Logout or Delete Account
+
+35. patient_017_account.png
+    Screen Name: Account
+
+36. patient_018_edit_profile.png
+    Screen Name: Edit Patient Profile
+
+37. patient_023_family_members.png
+    Screen Name: Family Members
+    Actions:
+    -> Add Family Member
+    -> Select existing family member
+    -> Update Family Member
+
+38. patient_029_add_family_member.png
+    Screen Name: Add Family Member
+    Flow:
+    -> Enter relation
+    -> Enter name, gender, DOB, mobile, email, blood group, and notes
+    -> Save Member
+    -> Return to Family Members
+
+39. patient_030_update_family_member.png
+    Screen Name: Update Family Member
+    Flow:
+    -> Load existing family member details
+    -> Update required fields
+    -> Save changes
+    -> Return to Family Members
+
+40. patient_019_logout_confirmation.png
+    Screen Name: Logout Confirmation
+    Actions:
+    -> Cancel
+    -> Logout
+
+41. patient_020_delete_account.png
+    Screen Name: Delete Account Warning
+    Actions:
+    -> Cancel
+    -> Confirm Account Deletion
+
+
+============================================================
+8. REUSABLE SHARED STATES
+============================================================
+
+42. shared_004_empty_state.png
+    Screen Name: Generic Empty State
+    Usage Examples:
+    -> No appointments
+    -> No health records
+    -> No notifications
+    -> No search results
+    Note:
+    Title, message, illustration, and CTA should be configurable.
+
+43. shared_005_offline_error.png
+    Screen Name: Offline / Network Error
+    Actions:
+    -> Try Again
+    -> Go to Home
+
+
+============================================================
+9. FINAL PATIENT BOTTOM NAVIGATION
+============================================================
+
+The same bottom navigation should be used consistently:
+
+1. Home
+2. Consult
+3. Appointments
+4. Records
+5. Account
+
+
+============================================================
+10. COMPLETE END-TO-END PATIENT FLOW
+============================================================
+
+Splash
+-> Mobile Login
+-> OTP Verification
+-> Create Profile
+-> Select Location
+-> Patient Home
+
+Patient Home
+├─ Find Doctor
+│  -> Doctor Discovery
+│  -> Doctor Listing
+│  -> Doctor Profile
+│  -> Select Slot
+│  -> Confirm Appointment
+│  -> Payment Method
+│  -> Payment Processing
+│  -> Booking Success / Payment Failed
+│  -> Appointment Detail
+│
+├─ Online Consult
+│  -> Online Doctor Listing
+│  -> Doctor Profile
+│  -> Select Slot
+│  -> Confirm Appointment
+│  -> Payment
+│  -> Booking Success
+│  -> Waiting Room
+│  -> Video Consultation
+│
+├─ Appointments
+│  -> Appointment Detail
+│  -> Reschedule
+│  -> Cancel
+│
+├─ Notifications
+│  -> Appointment / Record / Offer / System Detail
+│
+├─ Health Records
+│  -> Upload Health Record
+│  -> Record Detail
+│  -> Download / View / Print / Share
+│
+└─ Account
+   -> Edit Profile
+   -> Family Members
+      -> Add Family Member
+      -> Update Family Member
+   -> Logout
+   -> Delete Account
+
+
+============================================================
+TOTAL UNIQUE IMAGE SCREENS IN THE PACK
+============================================================
+
+23 original approved flow screens
+10 newly designed missing screens
+2 family-member form screens
+
+Total: 35 image screens
+
+Note:
+Some screens are reused in multiple flows, such as Doctor Listing,
+Doctor Profile, Select Slot, Payment Processing, Booking Success,
+and Appointment Detail.

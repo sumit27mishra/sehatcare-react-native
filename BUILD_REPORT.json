@@ -1,0 +1,12 @@
+{
+  "total_screens": 102,
+  "counts": {
+    "admin": 37,
+    "doctor": 17,
+    "patient": 35,
+    "receptionist": 13
+  },
+  "design_reference_pngs": 102,
+  "flow_files": 4,
+  "routingFix": "v3 explicit role routes with normalized web parameters"
+}

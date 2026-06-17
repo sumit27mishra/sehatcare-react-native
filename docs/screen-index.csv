@@ -1,0 +1,103 @@
+role,screen_id,title,kind,primary_route,show_bottom_nav
+admin,admin_001_login,Clinic Admin Login,login,/admin/admin_004_two_factor_verification,False
+admin,admin_002_forgot_password,Forgot Password,form,/admin/admin_003_reset_password,True
+admin,admin_003_reset_password,Reset Password,form,/admin/admin_001_login,True
+admin,admin_004_two_factor_verification,Two-Factor Verification,otp,/admin/admin_005_dashboard,False
+admin,admin_005_dashboard,Provider Admin Dashboard,dashboard,,True
+admin,admin_006_appointment_calendar,Appointment Calendar,calendar,/admin/admin_030_create_edit_appointment,True
+admin,admin_007_appointment_management,Appointment Management,list,/admin/admin_030_create_edit_appointment,True
+admin,admin_008_live_reception_queue,Live Reception Queue,queue,,True
+admin,admin_009_patient_management,Patient Management,list,/admin/admin_010_patient_profile_detail,True
+admin,admin_010_patient_profile_detail,Patient Profile Detail,detail,,True
+admin,admin_011_uploaded_reports_viewer,Uploaded Reports Viewer,detail,/admin/admin_010_patient_profile_detail,True
+admin,admin_012_followup_management,Follow-up Management,list,,True
+admin,admin_013_doctor_management,Doctor Management,list,/admin/admin_014_add_edit_doctor,True
+admin,admin_014_add_edit_doctor,Add / Edit Doctor,form,/admin/admin_013_doctor_management,True
+admin,admin_015_doctor_reports,Doctor Reports,reports,,True
+admin,admin_016_staff_management,Staff Management,list,/admin/admin_017_add_edit_staff,True
+admin,admin_017_add_edit_staff,Add / Edit Staff,form,/admin/admin_016_staff_management,True
+admin,admin_018_clinic_profile,Clinic Profile Management,profile,/admin/admin_018_clinic_profile,True
+admin,admin_019_branch_management,Branch Management,list,/admin/admin_032_add_edit_branch,True
+admin,admin_020_branch_switcher,Branch Switcher,list,/admin/admin_005_dashboard,True
+admin,admin_021_invoice_detail,Invoice Detail,billing,/admin/admin_033_billing_invoice_list,True
+admin,admin_022_notification_center,Notification Center,notifications,,True
+admin,admin_023_notification_management,Notification Management,list,/admin/admin_036_notification_rule_editor,True
+admin,admin_024_reports_analytics,Reports & Analytics,reports,/admin/admin_024_reports_analytics,True
+admin,admin_025_roles_permissions,Roles & Permissions,list,/admin/admin_035_create_edit_role,True
+admin,admin_026_audit_logs,Audit Logs,list,,True
+admin,admin_027_change_password,Change Password,form,/admin/admin_037_admin_profile,True
+admin,admin_028_global_search,Global Search,search,,True
+admin,admin_029_settings_configuration,Settings & Configuration,list,,True
+admin,admin_030_create_edit_appointment,Create / Edit Appointment,form,/admin/admin_031_appointment_detail,True
+admin,admin_031_appointment_detail,Admin Appointment Detail,detail,,True
+admin,admin_032_add_edit_branch,Add / Edit Branch,form,/admin/admin_019_branch_management,True
+admin,admin_033_billing_invoice_list,Billing & Invoice List,list,/admin/admin_021_invoice_detail,True
+admin,admin_034_payment_refund_detail,Payment / Refund Detail,billing,/admin/admin_033_billing_invoice_list,True
+admin,admin_035_create_edit_role,Create / Edit Role,form,/admin/admin_025_roles_permissions,True
+admin,admin_036_notification_rule_editor,Create / Edit Notification Rule,form,/admin/admin_023_notification_management,True
+admin,admin_037_admin_profile,Clinic Admin Profile,profile,,True
+doctor,doctor_001_login,Doctor Login,login,/doctor/doctor_002_dashboard,False
+doctor,doctor_002_dashboard,Doctor Dashboard,dashboard,,True
+doctor,doctor_003_my_appointments,My Appointments,list,,True
+doctor,doctor_004_patient_queue,Patient Queue,queue,/doctor/doctor_010_appointment_detail,True
+doctor,doctor_005_active_consultation,Active Consultation,consultation,/doctor/doctor_014_consultation_summary,True
+doctor,doctor_006_patient_history,Patient History,detail,,True
+doctor,doctor_007_prescription_builder,Prescription Builder,form,/doctor/doctor_015_prescription_sent,True
+doctor,doctor_008_schedule_availability,Schedule & Availability,calendar,/doctor/doctor_016_add_leave_block,True
+doctor,doctor_009_profile_management,Doctor Profile Management,profile,,True
+doctor,doctor_010_appointment_detail,Appointment Detail,detail,/doctor/doctor_005_active_consultation,True
+doctor,doctor_011_update_vitals,Update Vitals,form,/doctor/doctor_005_active_consultation,True
+doctor,doctor_012_diagnosis_clinical_notes,Diagnosis & Clinical Notes,form,/doctor/doctor_005_active_consultation,True
+doctor,doctor_013_video_consultation,Doctor Video Consultation,video,/doctor/doctor_014_consultation_summary,True
+doctor,doctor_014_consultation_summary,Consultation Summary,detail,/doctor/doctor_002_dashboard,True
+doctor,doctor_015_prescription_sent,Prescription Sent Successfully,success,/doctor/doctor_007_prescription_builder,False
+doctor,doctor_016_add_leave_block,Add Leave / Block Time,form,/doctor/doctor_008_schedule_availability,True
+doctor,shared_006_doctor_notifications,Doctor Notifications,notifications,,True
+patient,shared_001_splash,SehatCare,splash,/patient/shared_002_mobile_login,False
+patient,shared_002_mobile_login,Mobile Login,login,/patient/shared_003_otp_verification,False
+patient,shared_003_otp_verification,OTP Verification,otp,/patient/patient_001_create_profile,False
+patient,patient_001_create_profile,Create Profile,form,/patient/patient_002_select_location,True
+patient,patient_002_select_location,Select Location,search,/patient/patient_003_home,True
+patient,patient_003_home,Patient Home,dashboard,,True
+patient,patient_004_doctor_discovery,Doctor Search & Discovery,search,,True
+patient,patient_005_doctor_listing,Doctor Listing,list,,True
+patient,patient_006_doctor_profile,Doctor Profile,profile,/patient/patient_007_select_slot,True
+patient,patient_007_select_slot,Select Appointment Slot,calendar,/patient/patient_008_confirm_appointment,True
+patient,patient_008_confirm_appointment,Confirm Appointment,detail,/patient/patient_009_payment_method,True
+patient,patient_009_payment_method,Payment Method Selection,billing,/patient/patient_028_payment_processing,True
+patient,patient_010_payment_failed,Payment Failed,error,/patient/patient_028_payment_processing,False
+patient,patient_011_booking_success,Booking Success,success,/patient/patient_021_appointment_detail,False
+patient,patient_012_online_consult,Online Consult,dashboard,/patient/patient_005_doctor_listing,True
+patient,patient_013_appointments,My Appointments,list,,True
+patient,patient_014_reschedule_appointment,Reschedule Appointment,calendar,/patient/patient_021_appointment_detail,True
+patient,patient_015_cancel_appointment,Cancel Appointment,warning,/patient/patient_013_appointments,False
+patient,patient_016_health_records,Health Records,list,/patient/patient_024_upload_health_record,True
+patient,patient_017_account,Account,profile,,True
+patient,patient_018_edit_profile,Edit Patient Profile,form,/patient/patient_017_account,True
+patient,patient_019_logout_confirmation,Logout Confirmation,warning,/patient/shared_002_mobile_login,False
+patient,patient_020_delete_account,Delete Account Warning,warning,/patient/shared_002_mobile_login,False
+patient,patient_021_appointment_detail,Appointment Detail,detail,/patient/patient_026_waiting_room,True
+patient,patient_022_notifications,Notifications,notifications,,True
+patient,patient_023_family_members,Family Members,list,/patient/patient_029_add_family_member,True
+patient,patient_024_upload_health_record,Upload Health Record,form,/patient/patient_016_health_records,True
+patient,patient_025_record_detail,Health Record Detail,detail,,True
+patient,patient_026_waiting_room,Consultation Waiting Room,waiting,/patient/patient_027_video_consultation,True
+patient,patient_027_video_consultation,Video Consultation,video,/patient/patient_021_appointment_detail,True
+patient,patient_028_payment_processing,Processing Payment,processing,/patient/patient_011_booking_success,False
+patient,patient_029_add_family_member,Add Family Member,form,/patient/patient_023_family_members,True
+patient,patient_030_update_family_member,Update Family Member,form,/patient/patient_023_family_members,True
+patient,shared_004_empty_state,Nothing Here Yet,empty,/patient/patient_003_home,False
+patient,shared_005_offline_error,No Internet Connection,error,/patient/patient_003_home,False
+receptionist,receptionist_001_login,Receptionist Login,login,/receptionist/receptionist_002_dashboard,False
+receptionist,receptionist_002_dashboard,Receptionist Dashboard,dashboard,,True
+receptionist,receptionist_003_patient_search,Patient Search,search,,True
+receptionist,receptionist_004_walkin_registration,Walk-in Registration,form,/receptionist/receptionist_012_walkin_token_success,True
+receptionist,receptionist_005_patient_checkin,Patient Check-in,detail,/receptionist/receptionist_006_live_queue,True
+receptionist,receptionist_006_live_queue,Live Queue,queue,/receptionist/receptionist_007_billing_collection,True
+receptionist,receptionist_007_billing_collection,Billing Collection,billing,/receptionist/receptionist_013_payment_success_receipt,True
+receptionist,receptionist_008_patient_communications,Patient Communications,notifications,/receptionist/receptionist_008_patient_communications,True
+receptionist,receptionist_009_profile,Receptionist Profile,profile,,True
+receptionist,receptionist_010_book_appointment,Book Appointment,calendar,/receptionist/receptionist_011_appointment_detail,True
+receptionist,receptionist_011_appointment_detail,Receptionist Appointment Detail,detail,/receptionist/receptionist_005_patient_checkin,True
+receptionist,receptionist_012_walkin_token_success,Walk-in Token / Registration Success,success,/receptionist/receptionist_005_patient_checkin,False
+receptionist,receptionist_013_payment_success_receipt,Payment Success / Receipt,billing,/receptionist/receptionist_002_dashboard,True
